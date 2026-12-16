@@ -1,0 +1,92 @@
+[
+  {
+    "id":"agent-control","title":"Who controls your AI agent?","topic":"AI security","product":"OCI IAM & MCP Gateway","seconds":131,"youtube":"KTp_5mPNLZ0",
+    "hook":"I unlocked my phone to show you one photo. Why are you swiping?",
+    "summary":"Use OCI IAM and MCP Gateway to control which tools an AI agent can call.",
+    "steps":[
+      ["Define the task","I ask my agent to find a photo from Singapore. It needs search and view. Sharing and deleting are separate actions."],
+      ["Check the token","OCI IAM issues an OAuth access token. The MCP server checks its validity, audience and scopes before allowing the requested action."],
+      ["Limit the tools","In Oracle Integration’s MCP Gateway, allow only search and view through tool filters. The agent can find the photo. A delete call through the gateway is blocked."]
+    ],
+    "chapters":[[0,"The unlocked phone"],[35,"Model Context Protocol"],[57,"IAM and tool filters"],[92,"Invoices and payments"]],
+    "question":"An agent retrieves invoices. Who should be able to approve the payment?",
+    "answers":["The agent, if its prompt says to ask first","Only an authorized approver"],"correct":1,
+    "why":"A prompt guides behavior. Leaving the approval tool out of the agent’s permissions enforces the boundary.",
+    "refs":[["OCI IAM for MCP servers","https://blogs.oracle.com/cloud-infrastructure/securing-mcp-servers-with-oci-iam"],["Oracle Integration MCP Gateway","https://blogs.oracle.com/integration/introducing-oracle-integration-mcp-gateway-governed-access-for-enterprise-ai-agents"]]
+  },
+  {
+    "id":"security-mesh","title":"My key. Your room?","topic":"AI security","product":"Oracle AI Security Mesh","seconds":140,"youtube":"C3dkHco61bw",
+    "hook":"My key opens room 305. What if it opens 306 too?",
+    "summary":"See how a hotel booking reveals a missing authorization check.",
+    "steps":[
+      ["Identify the guest","Signing in proves who I am. The hotel app still needs to check whether I’m allowed to see this particular booking."],
+      ["Verify the finding","The team gives Oracle AI Security Mesh access to the test app and approves a test plan. Agents check the access boundary and confirm unexpected results."],
+      ["Check both outcomes","The team reviews and applies a fix to the booking service. Retest with two guests. I can see my booking, and yours stays private."]
+    ],
+    "chapters":[[0,"The hotel key"],[14,"The booking app"],[31,"How Mesh helps"],[73,"Review and retest"]],
+    "question":"After a fix, neither guest can open a booking. Did the fix work?",
+    "answers":["Yes, all access is blocked","No, guests must still see their own bookings"],"correct":1,
+    "why":"Test an allowed request and a denied request. A blanket denial breaks the service for the right guest.",
+    "refs":[["How Oracle AI Security Mesh works","https://blogs.oracle.com/ai-and-datascience/introducing-oracle-ai-security-mesh"]]
+  },
+  {
+    "id":"protecting-oci","title":"My ticket is confirmed. Why can’t I check in?","topic":"OCI security","product":"OCI workload resilience","seconds":148,"youtube":"r931c-Gs2aU",
+    "hook":"My seat is 12A. Will I still have it when the main system comes back?",
+    "summary":"Protect a check-in app and test whether recovery preserves the booking.",
+    "steps":[
+      ["Protect the route","Place a web application firewall at the public entry point. Keep the app and database private. Use network security groups to allow only the required connections."],
+      ["Test the journey","Monitor a test booking all the way to a boarding pass. If the database fails, switch to a prepared standby using the team’s recovery plan."],
+      ["Reconcile the data","A bad update can reach the standby too. Practise restoring a clean backup in isolation. Measure recovery time and compare bookings, seat assignments and missing transactions."]
+    ],
+    "chapters":[[0,"The check-in problem"],[40,"Protect each layer"],[84,"Test and fail over"],[107,"Restore and reconcile"]],
+    "question":"The backup system serves requests, but my pass shows seat 14C. Is recovery complete?",
+    "answers":["No, reconcile the seat and booking first","Yes, the service is responding"],"correct":0,
+    "why":"Availability is only one test. Verify business data against a trusted record before declaring recovery complete.",
+    "refs":[["Oracle Data Guard role transitions","https://docs.oracle.com/en/database/oracle/oracle-database/21/dgbkr/using-data-guard-broker-to-manage-switchovers-failovers.html"],["OCI backup practices","https://docs.oracle.com/en/solutions/oci-best-practices/back-your-data1.html"]]
+  },
+  {
+    "id":"defense-factory","title":"How do you know a fix worked?","topic":"AI security","product":"OpenAI Defense Factory","seconds":139,
+    "hook":"The doctor prescribed a treatment. Why schedule a follow-up visit?",
+    "summary":"Follow a security issue from the first signal to a verified fix.",
+    "steps":[
+      ["Inventory and discovery","At registration, the clinic opens my record. The security team maps each service to an owner and gathers potential issues from its tools."],
+      ["Validation and ownership","A test result needs a diagnosis. Agents help confirm findings in an isolated environment and combine duplicates. A named team takes responsibility."],
+      ["Verified remediation","People review and deploy the change. Run the check again and confirm normal behavior still works. Record the result for the next review."]
+    ],
+    "chapters":[[0,"The approach"],[43,"Five stages"],[68,"A hospital visit"],[111,"Shared context and oversight"]],
+    "question":"An engineer merged a patch. What evidence closes the issue?",
+    "answers":["The merge notification","A successful retest of the deployed change"],"correct":1,
+    "why":"A merged patch may not be running yet. A follow-up check establishes what actually changed for users.",
+    "refs":[["OpenAI’s Defense Factory","https://openai.com/the-defense-factory/"]]
+  },
+  {
+    "id":"private-vm","title":"How do I reach a private VM?","topic":"OCI security","product":"OCI Bastion","seconds":41,
+    "hook":"A technician needs 30 minutes in a locked server room. Would you give them a permanent key?",
+    "summary":"Give an administrator temporary SSH access without a public VM address.",
+    "steps":[
+      ["Authorize the visit","Use OCI Identity and Access Management (IAM) policies to control who can create a Bastion session for the intended target."],
+      ["Open a temporary path","OCI Bastion provides a time-limited route to a private virtual machine. The network must allow the connection, and the VM still checks the SSH credentials."],
+      ["Check expiry","Verify access during the maintenance window and confirm the expired session no longer works. Use OCI Audit to review who created the session and when."]
+    ],
+    "chapters":[[0,"Private access"],[10,"Session expiry"],[15,"IAM policies"],[29,"Audit records"]],
+    "question":"The technician returns tomorrow. Can they reuse yesterday’s expired session?",
+    "answers":["No, they need a new authorized session","Yes, the VM is unchanged"],"correct":0,
+    "why":"The time limit applies to the session. A new session requires authorization, even for the same VM.",
+    "refs":[["OCI Bastion overview","https://docs.oracle.com/en-us/iaas/Content/Bastion/Concepts/bastionoverview.htm"],["OCI Audit overview","https://docs.oracle.com/en-us/iaas/Content/Audit/Concepts/auditoverview.htm"]]
+  },
+  {
+    "id":"security-map","title":"Which OCI security service do I need?","topic":"OCI security","product":"OCI security services","seconds":369,"wide":true,
+    "hook":"At a bank, who checks my ID, who guards the vault and who reviews the alarms?",
+    "summary":"Choose a control by asking what you need to protect.",
+    "steps":[
+      ["Who gets access?","A teller’s badge identifies them. IAM policies define what they can do. Network security groups restrict which systems can communicate."],
+      ["What protects the records?","OCI Vault manages encryption keys. Data Safe can identify sensitive database fields and mask them in a test copy."],
+      ["Prevent or detect?","Security Zones can reject changes that violate a policy. Cloud Guard detects risky configurations and can trigger configured responses. Audit records API activity for review."]
+    ],
+    "chapters":[[0,"Identity and access"],[77,"Network controls"],[145,"Data protection"],[231,"Detection and response"],[292,"Workload protection"]],
+    "question":"A team must prevent a prohibited resource configuration at creation time. Which service fits?",
+    "answers":["OCI Audit","OCI Security Zones"],"correct":1,
+    "why":"An applicable Security Zone policy can reject the operation. Audit provides a record of activity for later review.",
+    "refs":[["OCI security services","https://docs.oracle.com/en-us/iaas/Content/Security/Concepts/security_features.htm"],["Getting started with Security Zones","https://docs.oracle.com/en-us/iaas/Content/security-zone/using/get-started.htm"]]
+  }
+]

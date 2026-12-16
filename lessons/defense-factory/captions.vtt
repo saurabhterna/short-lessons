@@ -1,0 +1,410 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:01.667
+Hey guys, Saurabh here!
+
+2
+00:00:01.667 --> 00:00:03.200
+So today, let’s understand
+
+3
+00:00:03.200 --> 00:00:05.100
+OpenAI’s Defense Factory.
+
+4
+00:00:05.100 --> 00:00:06.133
+It’s an always-on,
+
+5
+00:00:06.133 --> 00:00:07.167
+agent-first way
+
+6
+00:00:07.167 --> 00:00:09.167
+to find and fix vulnerabilities.
+
+7
+00:00:09.167 --> 00:00:11.033
+Why did OpenAI build this?
+
+8
+00:00:11.033 --> 00:00:12.467
+Attackers are now using
+
+9
+00:00:12.467 --> 00:00:13.867
+open-weight AI models
+
+10
+00:00:13.867 --> 00:00:16.000
+to run long, automated attacks.
+
+11
+00:00:16.000 --> 00:00:17.267
+So even our defenders
+
+12
+00:00:17.267 --> 00:00:18.400
+need a factory too,
+
+13
+00:00:18.400 --> 00:00:19.833
+one that runs continuously
+
+14
+00:00:19.833 --> 00:00:21.333
+and never stops.
+
+15
+00:00:21.333 --> 00:00:23.133
+Now see, it’s not a new tool,
+
+16
+00:00:23.133 --> 00:00:23.700
+right?
+
+17
+00:00:23.700 --> 00:00:24.567
+Look at this block.
+
+18
+00:00:24.567 --> 00:00:25.500
+These are the tools
+
+19
+00:00:25.500 --> 00:00:26.467
+you already have.
+
+20
+00:00:26.467 --> 00:00:27.400
+Source control,
+
+21
+00:00:27.400 --> 00:00:28.267
+security scanners,
+
+22
+00:00:28.267 --> 00:00:29.367
+and issue trackers.
+
+23
+00:00:29.367 --> 00:00:30.300
+Below, we attach
+
+24
+00:00:30.300 --> 00:00:31.500
+the Defense Factory layer,
+
+25
+00:00:31.500 --> 00:00:32.433
+connected through
+
+26
+00:00:32.433 --> 00:00:34.633
+MCP, CLI and APIs.
+
+27
+00:00:34.633 --> 00:00:36.233
+Here you have agents,
+
+28
+00:00:36.233 --> 00:00:37.367
+security skills,
+
+29
+00:00:37.367 --> 00:00:38.467
+AI models and
+
+30
+00:00:38.467 --> 00:00:40.567
+isolated test environments.
+
+31
+00:00:40.567 --> 00:00:41.467
+Now let’s look at
+
+32
+00:00:41.467 --> 00:00:43.033
+how it actually works.
+
+33
+00:00:43.033 --> 00:00:44.400
+It has five stages.
+
+34
+00:00:44.400 --> 00:00:45.467
+First, inventory.
+
+35
+00:00:45.467 --> 00:00:46.367
+Know what you have
+
+36
+00:00:46.367 --> 00:00:47.800
+and who owns it.
+
+37
+00:00:47.800 --> 00:00:48.900
+Second, discovery.
+
+38
+00:00:48.900 --> 00:00:50.800
+Scan for candidate findings.
+
+39
+00:00:50.800 --> 00:00:52.033
+Third, validation.
+
+40
+00:00:52.033 --> 00:00:53.533
+Reproduce, confirm,
+
+41
+00:00:53.533 --> 00:00:55.067
+and merge duplicates.
+
+42
+00:00:55.067 --> 00:00:56.333
+Fourth, we have ownership.
+
+43
+00:00:56.333 --> 00:00:58.400
+Route it to the right owner.
+
+44
+00:00:58.400 --> 00:00:59.600
+And fifth, we have
+
+45
+00:00:59.600 --> 00:01:00.533
+verified fix.
+
+46
+00:01:00.533 --> 00:01:01.767
+Patch, deploy,
+
+47
+00:01:01.767 --> 00:01:03.367
+and check if it holds.
+
+48
+00:01:03.367 --> 00:01:04.900
+And then the loop repeats,
+
+49
+00:01:04.900 --> 00:01:06.367
+again and again.
+
+50
+00:01:06.367 --> 00:01:07.200
+Let’s relate it
+
+51
+00:01:07.200 --> 00:01:08.967
+to a real-world example.
+
+52
+00:01:08.967 --> 00:01:10.133
+A hospital visit.
+
+53
+00:01:10.133 --> 00:01:11.933
+You go to registration first.
+
+54
+00:01:11.933 --> 00:01:13.700
+That’s similar to inventory.
+
+55
+00:01:13.700 --> 00:01:15.300
+You give all your context
+
+56
+00:01:15.300 --> 00:01:16.633
+and details here.
+
+57
+00:01:16.633 --> 00:01:18.200
+Then the tests you do
+
+58
+00:01:18.200 --> 00:01:19.667
+are like discovery.
+
+59
+00:01:19.667 --> 00:01:20.767
+Scan and collect
+
+60
+00:01:20.767 --> 00:01:21.867
+candidate findings,
+
+61
+00:01:21.867 --> 00:01:23.967
+guided by the threat model.
+
+62
+00:01:23.967 --> 00:01:25.233
+Next, from the tests,
+
+63
+00:01:25.233 --> 00:01:26.967
+we confirm the diagnosis.
+
+64
+00:01:26.967 --> 00:01:28.333
+That’s validation.
+
+65
+00:01:28.333 --> 00:01:29.633
+We reproduce and confirm
+
+66
+00:01:29.633 --> 00:01:30.400
+the finding
+
+67
+00:01:30.400 --> 00:01:31.600
+and merge duplicates
+
+68
+00:01:31.600 --> 00:01:33.733
+before raising any issue.
+
+69
+00:01:33.733 --> 00:01:35.233
+Then a named consultant
+
+70
+00:01:35.233 --> 00:01:36.300
+takes your case.
+
+71
+00:01:36.300 --> 00:01:37.300
+That’s ownership.
+
+72
+00:01:37.300 --> 00:01:38.367
+Find the right owner,
+
+73
+00:01:38.367 --> 00:01:39.267
+route the issue
+
+74
+00:01:39.267 --> 00:01:40.533
+and follow up.
+
+75
+00:01:40.533 --> 00:01:42.200
+Finally, we do the treatment
+
+76
+00:01:42.200 --> 00:01:43.300
+and a follow-up visit
+
+77
+00:01:43.300 --> 00:01:45.033
+to check if it has worked.
+
+78
+00:01:45.033 --> 00:01:46.767
+That’s your verified fix.
+
+79
+00:01:46.767 --> 00:01:47.667
+Patch, deploy,
+
+80
+00:01:47.667 --> 00:01:50.167
+and check the fix really holds.
+
+81
+00:01:50.167 --> 00:01:51.133
+Now there are two things
+
+82
+00:01:51.133 --> 00:01:52.233
+that make this work.
+
+83
+00:01:52.233 --> 00:01:53.767
+First, we have a shared
+
+84
+00:01:53.767 --> 00:01:55.267
+SECURITY.md file.
+
+85
+00:01:55.267 --> 00:01:56.800
+It carries your system context
+
+86
+00:01:56.800 --> 00:01:58.133
+across every stage.
+
+87
+00:01:58.133 --> 00:01:59.433
+So each pass builds
+
+88
+00:01:59.433 --> 00:02:00.633
+on the last one.
+
+89
+00:02:00.633 --> 00:02:02.167
+And second, humans
+
+90
+00:02:02.167 --> 00:02:03.167
+stay in control.
+
+91
+00:02:03.167 --> 00:02:04.233
+You set the boundaries
+
+92
+00:02:04.233 --> 00:02:06.333
+and review the big changes.
+
+93
+00:02:06.333 --> 00:02:08.067
+So guys, that’s OpenAI’s
+
+94
+00:02:08.067 --> 00:02:09.000
+Defense Factory.
+
+95
+00:02:09.000 --> 00:02:10.667
+Five stages running
+
+96
+00:02:10.667 --> 00:02:11.567
+on repeat.
+
+97
+00:02:11.567 --> 00:02:12.700
+Which stage do you need
+
+98
+00:02:12.700 --> 00:02:13.467
+to work on using
+
+99
+00:02:13.467 --> 00:02:15.267
+the Defense Factory?
+
+100
+00:02:15.267 --> 00:02:16.167
+So save this,
+
+101
+00:02:16.167 --> 00:02:17.200
+share it with your team.
+
+102
+00:02:17.200 --> 00:02:18.570
+Take care. Bye-bye!
+

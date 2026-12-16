@@ -1,0 +1,264 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.867
+Suppose I unlock my phone
+
+2
+00:00:01.867 --> 00:00:04.967
+and give it to you to show you
+one photograph.
+
+3
+00:00:04.967 --> 00:00:06.500
+And you start swiping
+
+4
+00:00:06.500 --> 00:00:07.967
+left and right.
+
+5
+00:00:07.967 --> 00:00:09.033
+Now, wait a minute.
+
+6
+00:00:09.033 --> 00:00:11.567
+I just wanted to show you
+one photograph.
+
+7
+00:00:11.567 --> 00:00:14.033
+And just because
+I have unlocked my phone,
+
+8
+00:00:14.033 --> 00:00:16.433
+that does not mean
+you got permission
+
+9
+00:00:16.433 --> 00:00:18.800
+to access everything on it.
+
+10
+00:00:18.800 --> 00:00:21.367
+So now, are we making
+the same mistake
+
+11
+00:00:21.367 --> 00:00:23.200
+with our AI agents?
+
+12
+00:00:23.200 --> 00:00:24.467
+Let me explain.
+
+13
+00:00:24.467 --> 00:00:26.900
+Suppose I ask my AI agent
+
+14
+00:00:26.900 --> 00:00:30.133
+to find a photograph
+from my last Singapore trip.
+
+15
+00:00:30.133 --> 00:00:32.733
+Now, to do that, my AI agent
+
+16
+00:00:32.733 --> 00:00:35.100
+needs access
+to my photo gallery.
+
+17
+00:00:35.100 --> 00:00:36.767
+And that’s where MCP,
+
+18
+00:00:36.767 --> 00:00:39.400
+or Model Context Protocol,
+comes in.
+
+19
+00:00:39.400 --> 00:00:41.367
+MCP allows AI agents
+
+20
+00:00:41.367 --> 00:00:43.267
+to connect to my photo gallery
+
+21
+00:00:43.267 --> 00:00:44.267
+and use the tools
+
+22
+00:00:44.267 --> 00:00:46.333
+to search, view, share
+
+23
+00:00:46.333 --> 00:00:48.667
+and even delete photographs.
+
+24
+00:00:48.667 --> 00:00:49.767
+But hold on.
+
+25
+00:00:49.767 --> 00:00:53.467
+I only asked my AI agent
+to find a photograph.
+
+26
+00:00:53.467 --> 00:00:55.767
+Who decides what my AI agent
+
+27
+00:00:55.767 --> 00:00:57.667
+is actually allowed to do?
+
+28
+00:00:57.667 --> 00:00:59.267
+That’s where OCI
+
+29
+00:00:59.267 --> 00:01:01.067
+Identity and Access Management,
+
+30
+00:01:01.067 --> 00:01:04.033
+or OCI IAM,
+comes into the picture.
+
+31
+00:01:04.033 --> 00:01:06.167
+OCI IAM helps verify
+
+32
+00:01:06.167 --> 00:01:07.733
+who is requesting access
+
+33
+00:01:07.733 --> 00:01:09.433
+and issue an access token
+
+34
+00:01:09.433 --> 00:01:11.800
+with the permitted scope.
+
+35
+00:01:11.800 --> 00:01:15.367
+And using Oracle Integration’s
+MCP Gateway,
+
+36
+00:01:15.367 --> 00:01:17.567
+I can control which tools
+
+37
+00:01:17.567 --> 00:01:20.167
+my AI agent is allowed to use.
+
+38
+00:01:20.167 --> 00:01:23.600
+So, can my AI agent
+search for a photograph?
+
+39
+00:01:23.600 --> 00:01:24.433
+Yes.
+
+40
+00:01:24.433 --> 00:01:25.800
+Display that photograph?
+
+41
+00:01:25.800 --> 00:01:26.667
+Yes.
+
+42
+00:01:26.667 --> 00:01:28.400
+Share or delete it?
+
+43
+00:01:28.400 --> 00:01:29.100
+No.
+
+44
+00:01:29.100 --> 00:01:32.967
+Because I have not given
+those permissions.
+
+45
+00:01:32.967 --> 00:01:35.800
+Now, imagine the same thing
+in an enterprise.
+
+46
+00:01:35.800 --> 00:01:38.867
+An AI agent can retrieve
+an invoice,
+
+47
+00:01:38.867 --> 00:01:40.733
+but cannot approve
+the payment.
+
+48
+00:01:40.733 --> 00:01:42.567
+It can check
+your account balance,
+
+49
+00:01:42.567 --> 00:01:44.467
+but cannot transfer money.
+
+50
+00:01:44.467 --> 00:01:47.733
+It can identify unused
+cloud resources,
+
+51
+00:01:47.733 --> 00:01:49.667
+but cannot delete them.
+
+52
+00:01:49.667 --> 00:01:53.033
+This is called the principle
+of least privilege.
+
+53
+00:01:53.033 --> 00:01:55.833
+Give your AI agent
+only the access
+
+54
+00:01:55.833 --> 00:01:58.133
+it needs to perform its task.
+
+55
+00:01:58.133 --> 00:01:59.067
+And remember,
+
+56
+00:01:59.067 --> 00:02:02.900
+I unlocked my phone to show you
+just one photograph.
+
+57
+00:02:02.900 --> 00:02:04.433
+Want to learn more about it?
+
+58
+00:02:04.433 --> 00:02:05.733
+Scan this QR code
+
+59
+00:02:05.733 --> 00:02:09.400
+to read the blog post
+on OCI IAM and MCP.
+
+60
+00:02:09.400 --> 00:02:11.167
+Thanks for watching.
+

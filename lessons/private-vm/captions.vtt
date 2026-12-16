@@ -1,0 +1,68 @@
+WEBVTT
+
+1
+00:00:00.175 --> 00:00:03.480
+So if an admin needs to SSH
+into a compute instance,
+
+2
+00:00:03.525 --> 00:00:05.780
+well, they can go
+through Bastion.
+
+3
+00:00:06.245 --> 00:00:07.620
+So you do not need
+to configure
+
+4
+00:00:07.665 --> 00:00:10.410
+an additional jump host
+for your bastion server.
+
+5
+00:00:10.685 --> 00:00:12.480
+You can use this
+particular service,
+
+6
+00:00:12.525 --> 00:00:15.227
+which can have sessions
+that are time-limited.
+
+7
+00:00:15.752 --> 00:00:17.497
+Who can access what?
+
+8
+00:00:17.772 --> 00:00:22.547
+OCI IAM, or Identity and Access
+Management, is the foundation.
+
+9
+00:00:22.592 --> 00:00:25.937
+So users, groups, policies,
+compartments,
+
+10
+00:00:25.982 --> 00:00:28.937
+identity domains,
+everything starts here.
+
+11
+00:00:29.322 --> 00:00:30.997
+And finally, we have Audit.
+
+12
+00:00:31.352 --> 00:00:34.767
+So you can do the audit trail
+for compliance and forensics.
+
+13
+00:00:36.282 --> 00:00:38.377
+I hope you found this lesson useful.
+
+14
+00:00:38.422 --> 00:00:39.997
+Thanks for watching.
+

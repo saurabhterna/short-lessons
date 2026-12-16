@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.wav
+*.cmproj/
+*.m4a
+node_modules/

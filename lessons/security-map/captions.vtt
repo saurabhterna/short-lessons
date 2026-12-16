@@ -1,0 +1,550 @@
+WEBVTT
+
+1
+00:00:00.175 --> 00:00:03.480
+So if an admin needs to SSH
+into a compute instance,
+
+2
+00:00:03.525 --> 00:00:05.780
+well, they can go
+through Bastion.
+
+3
+00:00:06.225 --> 00:00:10.820
+In this lesson, instead of just
+listing the services with icons,
+
+4
+00:00:10.865 --> 00:00:12.550
+we are going to organize them
+
+5
+00:00:12.595 --> 00:00:16.030
+around the security questions
+they actually answer.
+
+6
+00:00:16.215 --> 00:00:17.960
+Who can access what?
+
+7
+00:00:18.235 --> 00:00:23.010
+OCI IAM, or Identity and Access
+Management, is the foundation.
+
+8
+00:00:23.055 --> 00:00:26.400
+So users, groups, policies,
+compartments,
+
+9
+00:00:26.445 --> 00:00:29.400
+identity domains,
+everything starts here.
+
+10
+00:00:29.725 --> 00:00:32.670
+Also, then we have IAM deny policies.
+
+11
+00:00:32.715 --> 00:00:35.630
+That allows you to block certain actions,
+
+12
+00:00:35.675 --> 00:00:38.830
+and they take priority
+over allow policies.
+
+13
+00:00:38.875 --> 00:00:42.320
+So suppose you have given
+your team a broader access.
+
+14
+00:00:42.365 --> 00:00:45.020
+You can use a deny policy to block
+
+15
+00:00:45.065 --> 00:00:47.420
+specific unauthorized operation.
+
+16
+00:00:47.655 --> 00:00:49.940
+And then we have
+multifactor authentication
+
+17
+00:00:49.985 --> 00:00:51.580
+and adaptive security.
+
+18
+00:00:51.625 --> 00:00:55.670
+That allows you to implement
+multifactor authentication,
+
+19
+00:00:55.715 --> 00:00:57.810
+risk-based sign-on policies,
+
+20
+00:00:57.855 --> 00:01:01.740
+and FIDO passkeys
+for passwordless logins.
+
+21
+00:01:01.945 --> 00:01:03.359
+Then we have Access Governance.
+
+22
+00:01:03.869 --> 00:01:05.594
+So you can do the things like
+
+23
+00:01:05.639 --> 00:01:08.244
+access review, identity analytics,
+
+24
+00:01:08.289 --> 00:01:11.504
+time-bound access
+that expires automatically.
+
+25
+00:01:11.769 --> 00:01:13.444
+And finally, we have Audit.
+
+26
+00:01:13.799 --> 00:01:17.214
+So you can do the audit trail
+for compliance and forensics.
+
+27
+00:01:17.939 --> 00:01:20.174
+How do you protect the network?
+
+28
+00:01:20.349 --> 00:01:23.934
+First, security list
+and network security group.
+
+29
+00:01:23.979 --> 00:01:26.334
+They are basic firewall controls
+
+30
+00:01:26.379 --> 00:01:29.544
+that allow you to define rules by port,
+
+31
+00:01:29.589 --> 00:01:32.184
+protocols and IP range,
+
+32
+00:01:32.229 --> 00:01:35.244
+where security lists
+operate at subnet level,
+
+33
+00:01:35.289 --> 00:01:39.894
+and NSGs, or network security groups,
+operate at VNIC level.
+
+34
+00:01:40.099 --> 00:01:42.334
+Next, we have Zero Trust Packet Routing.
+
+35
+00:01:42.499 --> 00:01:46.354
+You apply security attributes
+to your resources.
+
+36
+00:01:46.399 --> 00:01:49.064
+And then you write
+intent-based policies.
+
+37
+00:01:49.449 --> 00:01:54.114
+Next, Network Firewall is your
+managed next-generation firewall
+
+38
+00:01:54.159 --> 00:01:57.354
+that allows you to do
+the deep packet inspection.
+
+39
+00:01:57.739 --> 00:02:00.854
+Following that, we have
+Web Application Firewall.
+
+40
+00:02:00.899 --> 00:02:02.854
+We also call it WAF.
+
+41
+00:02:02.899 --> 00:02:07.504
+That protects your web application
+from common threats.
+
+42
+00:02:07.549 --> 00:02:09.834
+So things like SQL injection,
+
+43
+00:02:09.879 --> 00:02:12.198
+cross-site scripting, bot attacks,
+
+44
+00:02:12.293 --> 00:02:14.558
+or Layer 7 DDoS attack.
+
+45
+00:02:14.743 --> 00:02:18.138
+And along with that,
+we also have DDoS protection
+
+46
+00:02:18.183 --> 00:02:21.238
+that is always on at the network edge.
+
+47
+00:02:21.283 --> 00:02:23.118
+So you do not need to configure it.
+
+48
+00:02:23.163 --> 00:02:25.088
+It is there by default.
+
+49
+00:02:25.333 --> 00:02:27.638
+Now the third question to answer.
+
+50
+00:02:27.683 --> 00:02:30.268
+How do we protect data?
+
+51
+00:02:30.513 --> 00:02:32.858
+So first, we have OCI Vault.
+
+52
+00:02:32.903 --> 00:02:34.428
+It is a key management service.
+
+53
+00:02:34.923 --> 00:02:38.578
+Virtual vault uses shared HSM partition.
+
+54
+00:02:38.803 --> 00:02:40.448
+Then you can have a private vault
+
+55
+00:02:40.493 --> 00:02:42.838
+that gives you dedicated partition.
+
+56
+00:02:43.063 --> 00:02:45.198
+Also, Dedicated KMS,
+
+57
+00:02:45.243 --> 00:02:48.668
+you get a non-shared,
+single-tenant HSM cluster.
+
+58
+00:02:48.903 --> 00:02:50.958
+And then, with the External KMS,
+
+59
+00:02:51.003 --> 00:02:54.768
+you can hold your keys
+entirely outside the OCI.
+
+60
+00:02:54.973 --> 00:02:58.268
+All these options help you
+to have a proper key management
+
+61
+00:02:58.313 --> 00:03:00.288
+as per your requirement.
+
+62
+00:03:00.633 --> 00:03:03.408
+Then we have OCI Certificates.
+
+63
+00:03:03.453 --> 00:03:08.308
+So this helps you to automate
+SSL and TLS certificate lifecycle.
+
+64
+00:03:08.353 --> 00:03:10.438
+You can create certificate authority,
+
+65
+00:03:10.483 --> 00:03:13.168
+issue certificates,
+and then auto-renew it.
+
+66
+00:03:13.533 --> 00:03:18.258
+Next, we have Data Safe service
+for database security.
+
+67
+00:03:18.303 --> 00:03:21.148
+It allows you to discover
+sensitive data,
+
+68
+00:03:21.193 --> 00:03:25.858
+classify it, mask it
+for the non-production environments.
+
+69
+00:03:25.903 --> 00:03:29.628
+Also, it allows you to audit
+database activities.
+
+70
+00:03:29.843 --> 00:03:32.058
+And then we have a security zone
+
+71
+00:03:32.103 --> 00:03:37.008
+that enforces security policies
+on an entire compartment.
+
+72
+00:03:37.053 --> 00:03:39.388
+So when you create or modify a resource
+
+73
+00:03:39.433 --> 00:03:42.338
+in a compartment with a security zone,
+
+74
+00:03:42.383 --> 00:03:47.678
+OCI validates the operation
+against the security zone policies.
+
+75
+00:03:47.723 --> 00:03:51.778
+And if any of the policies fail,
+the operation is denied.
+
+76
+00:03:51.983 --> 00:03:53.398
+Now the fourth question.
+
+77
+00:03:53.443 --> 00:03:56.158
+How do we detect and fix problems?
+
+78
+00:03:56.203 --> 00:03:57.868
+For that, we have Cloud Guard.
+
+79
+00:03:58.163 --> 00:04:00.538
+First, security posture management,
+
+80
+00:04:00.583 --> 00:04:04.458
+which can detect misconfigurations
+and auto-remediate them.
+
+81
+00:04:04.743 --> 00:04:06.878
+Next, Instance Security,
+
+82
+00:04:06.923 --> 00:04:11.178
+which uses eBPF-based detection
+at kernel level
+
+83
+00:04:11.223 --> 00:04:13.248
+for your compute instances.
+
+84
+00:04:13.293 --> 00:04:16.658
+So it can catch malicious
+processes and scripts.
+
+85
+00:04:16.893 --> 00:04:19.578
+And with Container Security,
+
+86
+00:04:19.623 --> 00:04:22.638
+it provides security posture
+management for OKE clusters.
+
+87
+00:04:22.853 --> 00:04:25.288
+And then we have a
+Vulnerability Scanning check
+
+88
+00:04:25.333 --> 00:04:28.328
+for your compute instances
+and container images
+
+89
+00:04:28.373 --> 00:04:32.098
+for known common vulnerabilities
+along with misconfigurations.
+
+90
+00:04:32.323 --> 00:04:35.378
+Now let us look at
+Threat Intelligence service.
+
+91
+00:04:35.423 --> 00:04:38.158
+Now this service provides threat feeds
+
+92
+00:04:38.203 --> 00:04:42.118
+with indicators of compromise
+and confidence scoring.
+
+93
+00:04:42.163 --> 00:04:45.288
+And it is integrated directly
+with Cloud Guard.
+
+94
+00:04:45.433 --> 00:04:49.068
+And then finally, we have
+Logging and Monitoring stack
+
+95
+00:04:49.113 --> 00:04:52.238
+that gives you centralized visibility.
+
+96
+00:04:52.463 --> 00:04:56.128
+In the middle, we have
+OS and workload protection,
+
+97
+00:04:56.173 --> 00:05:00.678
+where we have shielded instances
+verifying the boot integrity.
+
+98
+00:05:00.883 --> 00:05:02.668
+Then we have OCI Bastion,
+
+99
+00:05:02.713 --> 00:05:06.898
+a managed service for providing
+access to private resources.
+
+100
+00:05:07.143 --> 00:05:08.518
+So you do not need
+to configure
+
+101
+00:05:08.563 --> 00:05:11.308
+an additional jump host
+for your bastion server.
+
+102
+00:05:11.583 --> 00:05:13.378
+You can use this
+particular service,
+
+103
+00:05:13.423 --> 00:05:16.125
+which can have sessions
+that are time-limited.
+
+104
+00:05:16.710 --> 00:05:20.995
+And then we have OS Management Hub
+for patching solution.
+
+105
+00:05:21.040 --> 00:05:23.415
+So it is a centralized OS patching
+
+106
+00:05:23.460 --> 00:05:26.665
+and package management system
+for your entire fleet.
+
+107
+00:05:26.710 --> 00:05:29.265
+And it supports lifecycle environment.
+
+108
+00:05:29.310 --> 00:05:30.935
+So you can stage rollouts
+
+109
+00:05:30.980 --> 00:05:33.575
+and test the patches
+in the dev environment
+
+110
+00:05:33.620 --> 00:05:35.845
+before pushing it to the production.
+
+111
+00:05:36.200 --> 00:05:39.485
+So let's wrap up this particular lesson
+with a quick recap.
+
+112
+00:05:39.990 --> 00:05:41.815
+Who can access what?
+
+113
+00:05:41.860 --> 00:05:43.845
+How do we protect the network?
+
+114
+00:05:43.890 --> 00:05:46.375
+Then how do we protect data?
+
+115
+00:05:46.420 --> 00:05:49.875
+And how to detect and fix the problems?
+
+116
+00:05:50.110 --> 00:05:52.585
+We have mapped the services to them,
+
+117
+00:05:52.630 --> 00:05:56.425
+so that hereafter, whenever you have
+any requirement,
+
+118
+00:05:56.470 --> 00:05:58.555
+you have to just ask the question,
+
+119
+00:05:58.600 --> 00:06:00.345
+and you can map the service
+
+120
+00:06:00.390 --> 00:06:04.175
+that can be a solution
+for your requirement.
+
+121
+00:06:04.470 --> 00:06:06.565
+I hope you found this lesson useful.
+
+122
+00:06:06.610 --> 00:06:08.185
+Thanks for watching.
+
