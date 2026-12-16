@@ -1,4 +1,4 @@
-# How do you know a fix worked?
+# How does OpenAI’s Defense Factory work?
 OpenAI Defense Factory · [2:19 video and chapters](https://saurabhterna.github.io/short-lessons/lessons/defense-factory/) · [MP4](lesson.mp4) · [Captions](captions.vtt)
 
 > The doctor prescribed a treatment. Why schedule a follow-up visit?

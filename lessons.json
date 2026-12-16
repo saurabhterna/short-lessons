@@ -180,12 +180,12 @@
   },
   {
     "id": "defense-factory",
-    "title": "How do you know a fix worked?",
+    "title": "How does OpenAI’s Defense Factory work?",
     "topic": "AI security",
     "product": "OpenAI Defense Factory",
     "seconds": 139,
     "hook": "The doctor prescribed a treatment. Why schedule a follow-up visit?",
-    "summary": "Follow a security issue from the first signal to a verified fix.",
+    "summary": "Use a hospital visit to understand the five stages from inventory to a verified fix.",
     "steps": [
       [
         "Inventory and discovery",
@@ -231,7 +231,8 @@
         "https://openai.com/the-defense-factory/"
       ]
     ],
-    "keywords": "hospital vulnerability remediation validation detection"
+    "keywords": "hospital vulnerability remediation validation detection defence factory cybersecurity five stages 5 steps how do you know a fix worked",
+    "youtube": "Ea35H0RuzwI"
   },
   {
     "id": "private-vm",
