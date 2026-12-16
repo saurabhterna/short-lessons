@@ -1,5 +1,5 @@
 # Who controls your AI agent?
-OCI IAM & MCP Gateway · [2:11 video and chapters](https://saurabhterna.github.io/short-lessons/lessons/agent-control/) · [MP4](lesson.mp4) · [Captions](captions.vtt)
+OCI IAM & MCP Gateway · [Watch on YouTube · 2:11](https://www.youtube.com/watch?v=KTp_5mPNLZ0) · [Lesson and chapters](https://saurabhterna.github.io/short-lessons/lessons/agent-control/) · [Captions](captions.vtt)
 
 > I unlocked my phone to show you one photo. Why are you swiping?
 

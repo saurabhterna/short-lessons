@@ -1,5 +1,5 @@
 # My key. Your room?
-Oracle AI Security Mesh · [2:20 video and chapters](https://saurabhterna.github.io/short-lessons/lessons/security-mesh/) · [MP4](lesson.mp4) · [Captions](captions.vtt)
+Oracle AI Security Mesh · [Watch on YouTube · 2:20](https://www.youtube.com/watch?v=C3dkHco61bw) · [Lesson and chapters](https://saurabhterna.github.io/short-lessons/lessons/security-mesh/) · [Captions](captions.vtt)
 
 > My key opens room 305. What if it opens 306 too?
 

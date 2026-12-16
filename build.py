@@ -30,6 +30,10 @@ def icon(name):
 def clock(seconds):
     return f'{seconds//60}:{seconds%60:02}'
 
+def youtube(row, start=0):
+    url = 'https://www.youtube.com/watch?v=' + row['youtube']
+    return url + (f'&t={start}s' if start else '')
+
 def save(row):
     return f'<button class="save" type="button" data-save="{row["id"]}" aria-label="Save lesson" aria-pressed="false" title="Save lesson">{icon("bookmark")}</button>'
 
@@ -43,12 +47,12 @@ def page(content, row=None):
 <title>{title}Short Lessons by Dr. Saurabh Patil</title>
 <meta name="description" content="{desc}"><meta property="og:image" content="{image}">
 <meta name="theme-color" content="#104844"><link rel="icon" href="{base}assets/mark.svg">
-<link rel="stylesheet" href="{base}assets/site.css"><script defer src="{base}assets/site.js"></script></head>
-<body><a class="skip" href="#content">Skip to content</a>
+<link rel="stylesheet" href="{base}assets/site.css?v=2"><script defer src="{base}assets/site.js?v=2"></script></head>
+<body data-lessons="{' '.join(i['id'] for i in items)}"><a class="skip" href="#content">Skip to content</a>
 <header><div class="wrap nav"><a class="brand" href="{base}"><img src="{base}assets/mark.svg" width="42" height="42" alt="">Short Lessons</a>
 <span class="author">by Dr. Saurabh Patil</span>
 <nav aria-label="Main"><a id="all" href="{base}">{icon('grid')}Library</a>
-<a id="saved" href="{base}#saved">{icon('bookmark')}Saved<span id="count" hidden></span></a>
+<a id="saved" href="{base if row else ''}#saved">{icon('bookmark')}Saved<span id="count" hidden></span></a>
 <a class="github-link" href="{repo}" aria-label="GitHub repository">{icon('github')}<span>GitHub</span>{icon('outside')}</a></nav>
 </div></header><main class="wrap" id="content">{content}</main>
 <footer class="wrap"><span>© Dr. Saurabh Patil</span><a href="{repo}">View on GitHub {icon('outside')}</a></footer>
@@ -70,7 +74,7 @@ def library():
 <div class="hero-text"><div class="label">Featured lesson</div>
 <h1>{d.get('headline',esc(d['title']))}</h1>
 <p>{esc(d['summary'])}</p>
-<div class="watch"><a class="primary" href="lessons/{d['id']}/?play">{icon('play')}Watch lesson</a><span>{icon('time')}{clock(d['seconds'])}</span></div></div>
+<div class="watch"><a class="primary" href="lessons/{d['id']}/">{icon('book')}Open lesson</a><span>{icon('time')}{clock(d['seconds'])}</span></div></div>
 <img alt="" src="assets/{d.get('feature',d['id'])}.svg"></section>
 <section aria-labelledby="listTitle"><div class="tools"><h2 id="listTitle">All lessons</h2><span id="total" aria-live="polite">{len(items)}</span>
 <div class="filters"><label class="search">{icon('search')}<input id="q" type="search" aria-label="Search lessons" placeholder="Search lessons…"></label>
@@ -82,16 +86,17 @@ def detail(d,following):
     wide=' wide' if d.get('wide') else ''
     steps=''.join(f'<li><div><h3>{esc(k)}</h3><p>{esc(v)}</p></div></li>' for k,v in d['steps'])
     refs=''.join(f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)} {icon("outside")}</a>' for title,url in d['refs'])
-    chapters=''.join(f'<button data-time="{s}"><span>{clock(s)}</span>{esc(label)}</button>' for s,label in d['chapters'])
+    chapters=''.join(f'<a href="{esc(youtube(d,s))}" target="_blank" rel="noopener"><span>{clock(s)}</span>{esc(label)} {icon("outside")}</a>' for s,label in d['chapters'])
     answers=''.join(f'<button type="button" data-choice="{n}">{esc(a)}</button>' for n,a in enumerate(d['answers']))
-    yt=f'<a href="https://www.youtube.com/shorts/{d["youtube"]}">YouTube {icon("outside")}</a>' if d.get('youtube') else ''
+    watch=esc(youtube(d))
     return page(f'''
 <div class="subnav"><a href="../../">{icon('back')} All lessons</a><button id="share">{icon('copy')} Copy link</button>{save(d)}</div>
 <article class="detail{wide}">
 <div class="intro"><span class="label">{esc(d['product'])} &nbsp; · &nbsp; {clock(d['seconds'])}</span><h1>{esc(d['title'])}</h1><p>{esc(d['hook'])}</p></div>
-<aside><video aria-label="{esc(d['title'])}" controls playsinline preload="metadata" poster="poster.jpg" src="lesson.mp4"><track kind="captions" label="English" srclang="en" src="captions.vtt"></video>
-<div class="media-links"><a download="{d['id']}.mp4" href="lesson.mp4">Download MP4</a><a download="{d['id']}.vtt" href="captions.vtt">Captions</a>{yt}</div>
-<details open><summary>Video chapters</summary>{chapters}</details></aside>
+<aside><a class="watch-cover" href="{watch}" target="_blank" rel="noopener" aria-label="Watch {esc(d['title'])} on YouTube">
+<img src="poster.jpg" alt=""><span>{icon('play')} Watch on YouTube {icon('outside')}</span></a>
+<details open><summary>Chapters on YouTube</summary>{chapters}</details>
+<div class="media-links"><a download="{d['id']}.vtt" href="captions.vtt">English captions</a></div></aside>
 <div class="notes"><ol>{steps}</ol>
 <section class="quiz" data-answer="{d['correct']}"><span class="label">{icon('book')}Quick check</span><h2>{esc(d['question'])}</h2>{answers}<div aria-live="polite"><p hidden><strong></strong> {esc(d['why'])}</p></div></section>
 <section class="refs"><h2>Read more</h2>{refs}</section>
@@ -101,7 +106,7 @@ def markdown(d):
     notes='\n'.join(f'{n}. **{k}** — {v}' for n,(k,v) in enumerate(d['steps'],1))
     refs=' · '.join(f'[{k}]({v})' for k,v in d['refs'])
     return f"""# {d['title']}
-{d['product']} · [{clock(d['seconds'])} video and chapters]({site}lessons/{d['id']}/) · [MP4](lesson.mp4) · [Captions](captions.vtt)
+{d['product']} · [Watch on YouTube · {clock(d['seconds'])}]({youtube(d)}) · [Lesson and chapters]({site}lessons/{d['id']}/) · [Captions](captions.vtt)
 
 > {d['hook']}
 
@@ -122,11 +127,17 @@ def markdown(d):
 [All lessons](../../README.md)
 """
 
+for path in root.rglob('*'):
+    if path.suffix.lower() in {'.mp4', '.mov', '.webm'} and path.is_file():
+        raise ValueError(f'Keep video files outside this repository and use YouTube instead: {path}')
+assert len(items)==len(set(d['youtube'] for d in items))
 assert len(items)==len(set(d['id'] for d in items))
 for i,d in enumerate(items):
     assert re.fullmatch('[a-z0-9-]+',d['id'])
     folder=root/'lessons'/d['id']
-    for asset in ['lesson.mp4','captions.vtt','poster.jpg']:
+    if not re.fullmatch('[a-zA-Z0-9_-]{11}', d.get('youtube','')):
+        raise ValueError(f"Missing or invalid YouTube ID for {d['id']}")
+    for asset in ['captions.vtt','poster.jpg']:
         assert (folder/asset).is_file(), (folder,asset)
     assert (root/'assets'/(d.get('art',d['id'])+'.svg')).is_file()
     times=[t for t,_ in d['chapters']]
@@ -134,14 +145,14 @@ for i,d in enumerate(items):
     (folder/'index.html').write_text(detail(d,items[(i+1)%len(items)]))
     (folder/'README.md').write_text(markdown(d))
 (root/'index.html').write_text(library())
-table='\n'.join(f"| [{d['product']}]({site}lessons/{d['id']}/) | {d['title']} | {clock(d['seconds'])} | [Notes](lessons/{d['id']}/README.md) |" for d in items)
+table='\n'.join(f"| [{d['product']}]({site}lessons/{d['id']}/) | {d['title']} | [{clock(d['seconds'])}]({youtube(d)}) | [Notes](lessons/{d['id']}/README.md) |" for d in items)
 (root/'README.md').write_text(f"""# Short Lessons · Dr. Saurabh Patil
 
 [**Open the video library →**]({site})
 
-Cloud and AI security through everyday situations. Watch a lesson, jump to a chapter or test your understanding.
+Cloud and AI security through everyday situations. Watch on YouTube, jump to a chapter or test your understanding.
 
-| Watch | Question | Length | Read |
+| Lesson | Question | YouTube | Read |
 |---|---|---|---|
 {table}
 

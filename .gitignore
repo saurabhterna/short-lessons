@@ -4,3 +4,8 @@ __pycache__/
 *.cmproj/
 *.m4a
 node_modules/
+
+# Video playback belongs on YouTube.
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.webm

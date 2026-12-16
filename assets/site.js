@@ -2,8 +2,14 @@
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const key = 'short-lessons.saved.v1';
-let saved = new Set();
-try { saved = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch {}
+const library = new Set(document.body.dataset.lessons.split(' '));
+function loadSaved() {
+  try {
+    const ids = JSON.parse(localStorage.getItem(key) || '[]');
+    return new Set(ids.filter(id => library.has(id)));
+  } catch { return new Set(); }
+}
+let saved = loadSaved();
 let toastTimer;
 function toast(message) {
   $('#toast').textContent = message;
@@ -56,7 +62,7 @@ for (const button of $$('[data-save]')) {
   });
 }
 window.addEventListener('pageshow', () => {
-  try { saved = new Set(JSON.parse(localStorage.getItem(key) || '[]')); } catch {}
+  saved = loadSaved();
   refresh();
 });
 if ($('#q')) {
@@ -66,26 +72,6 @@ if ($('#q')) {
   $('#none button').onclick = () => { location.hash = ''; reset(); };
   window.addEventListener('hashchange',reset);
 } else {
-  const player = $('video');
-  const chapters = $$('button[data-time]');
-  const play = () => player.play().catch(() => player.focus({preventScroll:true}));
-  const url = new URL(location.href);
-  if (url.searchParams.has('play')) {
-    url.searchParams.delete('play');
-    history.replaceState(null,'',url);
-    play();
-  }
-  for (const chapter of chapters) {
-    chapter.onclick = () => {
-      player.currentTime = Number(chapter.dataset.time);
-      if (player.getBoundingClientRect().top < 0) player.scrollIntoView({block:'center'});
-      play();
-    };
-  }
-  player.addEventListener('timeupdate',() => {
-    const active = chapters.filter(c => Number(c.dataset.time) <= player.currentTime).pop();
-    for (const chapter of chapters) chapter.classList.toggle('current', chapter === active);
-  });
   const buttons = $$('[data-choice]');
   const quiz = $('.quiz');
   for (const button of buttons) {

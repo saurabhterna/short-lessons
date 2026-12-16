@@ -1,5 +1,5 @@
 # My ticket is confirmed. Why can’t I check in?
-OCI workload resilience · [2:28 video and chapters](https://saurabhterna.github.io/short-lessons/lessons/protecting-oci/) · [MP4](lesson.mp4) · [Captions](captions.vtt)
+OCI workload resilience · [Watch on YouTube · 2:28](https://www.youtube.com/watch?v=r931c-Gs2aU) · [Lesson and chapters](https://saurabhterna.github.io/short-lessons/lessons/protecting-oci/) · [Captions](captions.vtt)
 
 > My seat is 12A. Will I still have it when the main system comes back?
 
