@@ -1,0 +1,10 @@
+<svg viewBox="0 0 480 245" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="w" width="30" height="40" patternUnits="userSpaceOnUse"><path fill="none" stroke="#c07147" opacity=".24" d="M0 20 15 0l15 20-15 20z"/><circle cx="15" cy="20" r="2" fill="#ffe6ae"/></pattern></defs>
+<path fill="#f5bd81" d="M0 0h480v245H0z"/><path fill="url(#w)" d="M0 0h480v245H0z"/>
+<path stroke="#b06645" stroke-width="6" d="M0 195h480M0 207h480"/><path fill="#c9805a" d="M0 210h480v35H0z"/>
+<g stroke="#523937" stroke-width="4"><path fill="#f5e4b4" d="M73 209V99a72 72 0 0 1 144 0v110zM260 209V99a72 72 0 0 1 144 0v110z"/>
+<path fill="#26726b" d="M85 209V99a60 60 0 0 1 120 0v110z"/><path fill="#c7593d" d="M272 209V99a60 60 0 0 1 120 0v110z"/>
+<path fill="none" stroke="#ffdda5" opacity=".38" d="M98 193V99a47 47 0 0 1 94 0v94zM285 193V99a47 47 0 0 1 94 0v94z"/>
+<g fill="#563936"><rect x="113" y="79" width="64" height="32" rx="7"/><rect x="300" y="79" width="64" height="32" rx="7"/></g><g fill="#ffcc70"><circle cx="180" cy="151" r="8"/><circle cx="369" cy="151" r="8"/></g></g>
+<g font-family="Georgia,serif" font-weight="bold" fill="#fff2cd" font-size="25" text-anchor="middle"><text x="145" y="104">305</text><text x="332" y="104">306</text></g>
+<g transform="translate(170 140) rotate(-16 68 40)"><rect width="134" height="82" x="2" y="5" rx="10" fill="#7e482e"/><rect width="134" height="82" rx="10" fill="#fcf0c9" stroke="#443532" stroke-width="4"/><path d="M2 21h130" stroke="#183e3f" stroke-width="15"/><g stroke="#bb5837" fill="none" stroke-width="6"><circle cx="29" cy="53" r="10"/><path d="M39 53h29m-6 0v9"/></g><text x="79" y="62" font-family="Georgia" font-weight="bold" font-size="22" fill="#193e3f">305</text></g></svg>
