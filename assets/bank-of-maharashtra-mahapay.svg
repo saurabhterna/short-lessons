@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <defs>
+    <linearGradient id="face" x2=".2" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#cde9de"/></linearGradient>
+    <linearGradient id="rim" x2=".6" y2="1"><stop stop-color="#ffe296"/><stop offset="1" stop-color="#ff984b"/></linearGradient>
+    <linearGradient id="lens" x2=".7" y2="1"><stop stop-color="#288178"/><stop offset="1" stop-color="#093637"/></linearGradient>
+    <g id="server">
+      <path d="M0 0l37-24h230L230 0" fill="#8ed5bd"/>
+      <path d="M230 0l37-24v48l-37 24" fill="#338983"/>
+      <rect width="233" height="48" rx="7" fill="url(#face)"/>
+      <path d="M20 15v18m12-18v18m12-18v18m12-18v18m12-18v18m12-18v18" stroke="#23625e" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="173" cy="24" r="6" fill="#eb7943"/><circle cx="193" cy="24" r="6" fill="#279578"/><circle cx="213" cy="24" r="6" fill="#279578"/>
+    </g>
+    <g id="coin">
+      <circle cy="5" r="29" fill="#bb632b"/><circle r="29" fill="url(#rim)"/><circle r="23" stroke="#ffedb4" stroke-width="2"/>
+      <path d="M-10-13H10M-10-6H10M-8-13C6-13 6 1-8 1L5 14" stroke="#713d24" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g stroke="#abdfce" opacity=".32">
+    <circle cx="303" cy="178" r="155"/><circle cx="303" cy="178" r="167" stroke-dasharray="2 7"/>
+    <ellipse cx="303" cy="178" rx="248" ry="105" transform="rotate(-20 303 178)"/>
+    <ellipse cx="303" cy="178" rx="239" ry="97" transform="rotate(17 303 178)" stroke-dasharray="6 6"/>
+  </g>
+  <circle cx="83" cy="244" r="5" fill="#ffc270"/><circle cx="527" cy="120" r="5" fill="#9ce7bf"/>
+  <ellipse cx="298" cy="279" rx="184" ry="15" fill="#082d30" opacity=".6"/>
+  <use href="#server" x="154" y="101"/><use href="#server" x="154" y="161"/><use href="#server" x="154" y="221"/>
+  <use href="#coin" transform="translate(128 177) rotate(-15) scale(1.25)"/><use href="#coin" transform="translate(454 72) rotate(18) scale(.82)"/>
+  <path d="M428 246l64 64" stroke="#092e31" stroke-width="37" stroke-linecap="round"/>
+  <path d="M428 242l64 64" stroke="url(#rim)" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="386" cy="205" r="84" fill="#082d30" opacity=".6"/>
+  <circle cx="386" cy="197" r="76" fill="url(#lens)" stroke="url(#rim)" stroke-width="13"/>
+  <path d="M331 171q10-22 36-30" stroke="white" opacity=".6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M366 177c3-27 46-29 43-1-1 16-23 17-23 32" stroke="#fff8e8" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="386" cy="231" r="8" fill="#fff8e8"/>
+</svg>

@@ -1,0 +1,232 @@
+WEBVTT
+
+00:00.097 --> 00:02.222
+₹92.54 crore
+
+00:02.222 --> 00:05.373
+in 1,113 transfers.
+
+00:05.373 --> 00:07.809
+And that too, in just four days.
+
+00:07.809 --> 00:10.451
+Now the question is,
+who approved those payments?
+
+00:10.451 --> 00:13.795
+Pune Police say that in the
+Bank of Maharashtra cyberattack,
+
+00:13.795 --> 00:15.602
+fraudsters moved the money
+
+00:15.602 --> 00:18.270
+to accounts across 57 banks.
+
+00:18.270 --> 00:20.096
+One of the affected bank accounts
+
+00:20.096 --> 00:23.058
+was for Maharashtra’s
+rural roads programme.
+
+00:23.058 --> 00:25.564
+Let us take a ₹10 lakh bill
+
+00:25.564 --> 00:27.971
+that needs to be paid
+to a road contractor.
+
+00:27.971 --> 00:30.738
+Imagine I work in the
+accounts department.
+
+00:30.738 --> 00:33.357
+I log in to our bank’s
+payment portal,
+
+00:33.357 --> 00:36.806
+select the contractor’s account
+and I enter ₹10 lakh.
+
+00:36.806 --> 00:38.072
+I click submit.
+
+00:38.072 --> 00:40.588
+So, what do you think?
+Has the contractor been paid?
+
+00:40.588 --> 00:41.604
+No.
+
+00:41.604 --> 00:43.382
+I’ve only prepared the payment.
+
+00:43.382 --> 00:46.107
+So in this case, I am the maker.
+
+00:46.107 --> 00:49.643
+My manager, Priya, logs in
+with a one-time password.
+
+00:49.643 --> 00:53.164
+She checks the amount and
+account number against the invoice.
+
+00:53.164 --> 00:54.634
+She’s the checker.
+
+00:54.634 --> 00:55.923
+Then she calls me.
+
+00:55.923 --> 00:59.286
+“Saurabh, the bill is correct,
+but I cannot clear it.”
+
+00:59.286 --> 01:02.285
+Let’s say her approval limit
+is ₹5 lakh.
+
+01:02.285 --> 01:04.421
+Our bill is for ₹10 lakh.
+
+01:04.421 --> 01:06.760
+But she entered an OTP, right?
+
+01:06.760 --> 01:09.322
+Yes, but that was for login.
+
+01:09.322 --> 01:11.497
+That does not raise her limit.
+
+01:11.497 --> 01:14.192
+So our finance head
+reviews the payment.
+
+01:14.192 --> 01:17.129
+He confirms the amount and
+the contractor’s account
+
+01:17.129 --> 01:19.246
+with a separate OTP.
+
+01:19.246 --> 01:20.996
+Two checks matter here.
+
+01:20.996 --> 01:22.975
+First, can he approve
+the ₹10 lakh?
+
+01:22.975 --> 01:26.274
+And second, is the amount
+within our daily limit?
+
+01:26.274 --> 01:29.849
+Once all the checks pass,
+the bank debits our account
+
+01:29.849 --> 01:32.237
+and the contractor gets paid.
+
+01:32.237 --> 01:34.791
+So where do the police think
+the attack happened?
+
+01:34.791 --> 01:38.022
+They suspect someone gained
+access to the server
+
+01:38.022 --> 01:39.936
+behind MahaPay.
+
+01:39.936 --> 01:43.203
+That’s the bank’s platform
+for corporate payments.
+
+01:43.203 --> 01:45.444
+Police also suspect tampering
+
+01:45.444 --> 01:49.261
+with the maker-checker process
+and the OTP system.
+
+01:49.261 --> 01:51.502
+Again, if you remember
+Priya’s call,
+
+01:51.502 --> 01:54.344
+we still need that
+finance head’s approval.
+
+01:54.344 --> 01:57.803
+Suppose the system showed
+that approval was in place,
+
+01:57.803 --> 01:59.735
+even though that hadn’t happened.
+
+01:59.735 --> 02:03.514
+If the bank trusted that record,
+it could release the money.
+
+02:03.514 --> 02:04.876
+But that was an example.
+
+02:04.876 --> 02:08.423
+The bank hasn’t explained
+exactly what failed.
+
+02:08.423 --> 02:10.794
+So, moving this huge amount
+is so simple?
+
+02:10.794 --> 02:11.871
+No.
+
+02:11.871 --> 02:13.533
+Priya has a valid OTP.
+
+02:13.533 --> 02:16.186
+She still could not
+pay the contractor.
+
+02:16.186 --> 02:19.065
+And would those transfers
+need over 1,000 OTPs?
+
+02:19.065 --> 02:20.547
+Not necessarily.
+
+02:20.547 --> 02:23.243
+One approval might cover
+the whole batch.
+
+02:23.243 --> 02:26.066
+Which manager needs
+to sign off? Did they?
+
+02:26.066 --> 02:30.317
+And last, were there daily limits
+on payments or OTP requests?
+
+02:30.317 --> 02:33.497
+How many OTPs were verified
+and for what?
+
+02:33.497 --> 02:37.386
+When did the bank first spot
+something unusual?
+
+02:37.386 --> 02:40.122
+There are many such questions
+that need to be answered.
+
+02:40.122 --> 02:41.872
+For that, I’ll bring Part 2
+
+02:41.872 --> 02:44.057
+when we have verified answers.
+
+02:44.057 --> 02:46.443
+Thank you for watching.
+Stay tuned.
