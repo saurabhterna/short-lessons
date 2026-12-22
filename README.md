@@ -6,6 +6,7 @@ Cloud and AI security through everyday situations. Watch on YouTube, jump to a c
 
 | Lesson | Question | YouTube | Read |
 |---|---|---|---|
+| [OCI Generative AI Guardrails](https://saurabhterna.github.io/short-lessons/lessons/indirect-prompt-injection/) | Who approved the ₹5,000 refund? | [0:53](https://www.youtube.com/watch?v=-WsIdrPBGMA) | [Notes](lessons/indirect-prompt-injection/README.md) |
 | [OCI IAM & MCP Gateway](https://saurabhterna.github.io/short-lessons/lessons/agent-control/) | Who controls your AI agent? | [2:11](https://www.youtube.com/watch?v=KTp_5mPNLZ0) | [Notes](lessons/agent-control/README.md) |
 | [Oracle AI Security Mesh](https://saurabhterna.github.io/short-lessons/lessons/security-mesh/) | My key. Your room? | [2:20](https://www.youtube.com/watch?v=C3dkHco61bw) | [Notes](lessons/security-mesh/README.md) |
 | [OCI workload resilience](https://saurabhterna.github.io/short-lessons/lessons/protecting-oci/) | My ticket is confirmed. Why can’t I check in? | [2:28](https://www.youtube.com/watch?v=r931c-Gs2aU) | [Notes](lessons/protecting-oci/README.md) |

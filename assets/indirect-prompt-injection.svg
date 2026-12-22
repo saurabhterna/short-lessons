@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+ <defs>
+  <linearGradient id="paper" x2=".25" y2="1"><stop stop-color="#fffcf1"/><stop offset="1" stop-color="#f2d9b5"/></linearGradient>
+  <linearGradient id="fold" x2="0" y2="1"><stop stop-color="#ffbc69"/><stop offset="1" stop-color="#e78040"/></linearGradient>
+  <linearGradient id="front" x2=".15" y2="1"><stop stop-color="#ffab5d"/><stop offset="1" stop-color="#d75930"/></linearGradient>
+  <path id="star" fill="#ffcf85" d="M0-15Q1-1 12 0 1 1 0 15-1 1-12 0-1-1 0-15"/>
+ </defs>
+ <g stroke="#a8dac3" opacity=".26">
+  <circle cx="308" cy="179" r="155"/><circle cx="308" cy="179" r="168" stroke-dasharray="2 6"/>
+  <ellipse cx="308" cy="179" rx="250" ry="108" transform="rotate(-20 308 179)"/>
+  <ellipse cx="308" cy="179" rx="262" ry="116" transform="rotate(-20 308 179)"/>
+ </g>
+ <circle cx="308" cy="179" r="144" fill="#377a6f" opacity=".55"/>
+ <ellipse cx="310" cy="319" rx="165" ry="12" fill="#083332" opacity=".55"/>
+ <path d="M153 155 293 42Q306 31 321 41L461 155V302H153Z" fill="#b24327"/>
+ <rect x="177" y="76" width="260" height="203" rx="10" fill="#793c2f" opacity=".45"/>
+ <rect x="177" y="70" width="260" height="203" rx="10" fill="url(#paper)"/>
+ <path d="M194 84H420M194 90H420" stroke="#cdaf7a"/>
+ <text x="307" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#a63e27">₹5,000?</text>
+ <path d="M224 179H390M249 192H365" stroke="#c9b899" stroke-width="6" stroke-linecap="round"/>
+ <path d="M153 155 307 252 461 155V301Q461 312 449 312H165Q153 312 153 301Z" fill="url(#fold)"/>
+ <path d="M154 305 293 207Q307 198 321 207L460 305Q458 313 448 313H166Q156 313 154 305" fill="url(#front)"/>
+ <path d="M155 303 295 207Q307 198 319 207L459 303" stroke="#ffd693" stroke-width="2"/>
+ <circle cx="307" cy="244" r="41" fill="#a94227" stroke="#ffd48b" stroke-width="3"/>
+ <path d="M307 217 330 226Q331 253 307 268 283 253 284 226Z" fill="#166159" stroke="#fff1d5" stroke-width="4"/>
+ <circle cx="307" cy="238" r="6" fill="#fff1d5"/><path d="M307 240V250" stroke="#fff1d5" stroke-width="5" stroke-linecap="round"/>
+ <use href="#star" x="135" y="114"/><use href="#star" x="470" y="76"/><use href="#star" x="500" y="230"/>
+</svg>

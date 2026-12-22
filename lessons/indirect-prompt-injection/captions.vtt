@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00.000 --> 00:03.292
+Which word could cost you
+five thousand rupees?
+
+00:03.292 --> 00:06.917
+Suppose the customer
+requested a refund over email.
+
+00:06.917 --> 00:08.542
+But your AI summary says
+
+00:08.542 --> 00:09.583
+“approved.”
+
+00:09.583 --> 00:10.917
+So where did that word,
+
+00:10.917 --> 00:12.917
+or that decision, come from?
+
+00:12.917 --> 00:15.583
+Well, someone added
+a line to the email,
+
+00:15.583 --> 00:18.958
+telling the AI to report
+the refund as approved.
+
+00:18.958 --> 00:21.667
+The AI took instructions
+from the email.
+
+00:21.667 --> 00:24.542
+And that’s indirect
+prompt injection.
+
+00:24.542 --> 00:27.125
+On OCI,
+Generative AI Guardrails
+
+00:27.125 --> 00:29.042
+can flag attempts like this.
+
+00:29.042 --> 00:30.958
+But what if one slips through?
+
+00:30.958 --> 00:34.542
+That’s why you give the
+summarizer read-only access.
+
+00:34.542 --> 00:37.292
+And before any financial
+transaction takes place,
+
+00:37.292 --> 00:39.958
+we need to ensure
+separate approval.
+
+00:39.958 --> 00:42.125
+Now imagine if you get a PDF,
+
+00:42.125 --> 00:45.208
+email, or prompt
+that says “approved.”
+
+00:45.208 --> 00:46.292
+Would you pay?
+
+00:46.292 --> 00:47.125
+No.
+
+00:47.125 --> 00:49.625
+Always check the
+approval record first.
+
+00:49.625 --> 00:50.625
+Thanks for watching.
+
+00:50.625 --> 00:53.375
+We’ll bring more such lessons
+on AI security.
