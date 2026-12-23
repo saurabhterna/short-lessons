@@ -1,5 +1,187 @@
 [
   {
+    "id": "bank-of-maharashtra-mule-accounts",
+    "lang": "en",
+    "other": "bank-of-maharashtra-mule-accounts-marathi",
+    "title": "Where did ₹92.54 crore go?",
+    "topic": "Banking security",
+    "product": "Bank of Maharashtra · Part 2 · English",
+    "seconds": 110,
+    "headline": "Where did<br><em>₹92.54 crore</em> go?",
+    "hook": "Rahul’s shop in Pune is still closed when his phone lights up. ₹10 lakh credited. I ask him, “What did you sell?” He shows me yesterday’s message instead.",
+    "summary": "Rahul hasn’t opened his shop, but ₹10 lakh just landed in his account. Follow the money to see how a mule account works in Part 2 of the Bank of Maharashtra story.",
+    "steps": [
+      [
+        "Read yesterday’s message",
+        "“Can you receive a payment for us and pass it on? We’ll pay you a commission.” In this fictional example, Rahul thinks he’s taken a part-time job. The money was stolen from a company. By routing it through Rahul’s account, the criminals have used it as a mule account."
+      ],
+      [
+        "Count the money once",
+        "₹10 lakh moves from the company’s account to Rahul’s. He sends ₹6 lakh to one account and ₹4 lakh to another. The three transfers add up to ₹20 lakh, but only ₹10 lakh left the company. In the Bank of Maharashtra investigation, Pune Police reported 1,113 first-layer transfers and 7,900 second-layer transfers. Those counts track how often money moved. They don’t tell us how much was lost."
+      ],
+      [
+        "Ask who pressed Send",
+        "Rahul never shared his OTP. He pressed Send himself. His statement shows ₹10 lakh in, ₹10 lakh out and nothing left from that payment. If unexpected money arrives, don’t forward it. Call your bank on its official number. In India, report financial cyber fraud immediately on 1930 or at cybercrime.gov.in."
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "Where did the money go?"
+      ],
+      [
+        15,
+        "The offer on Rahul’s phone"
+      ],
+      [
+        30,
+        "How a mule account works"
+      ],
+      [
+        41,
+        "One payment splits in two"
+      ],
+      [
+        51,
+        "Why the total looks like ₹20 lakh"
+      ],
+      [
+        63,
+        "What Pune Police reported"
+      ],
+      [
+        83,
+        "Who pressed Send?"
+      ],
+      [
+        95,
+        "What to do if money arrives"
+      ]
+    ],
+    "question": "Rahul receives ₹10 lakh and forwards ₹6 lakh and ₹4 lakh. How much left the company’s account?",
+    "answers": [
+      "₹20 lakh",
+      "₹10 lakh"
+    ],
+    "correct": 1,
+    "why": "Only the first debit came from the company. Rahul split that same ₹10 lakh between two accounts.",
+    "refs": [
+      [
+        "RBI guide to money mules, page 19",
+        "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf#page=19"
+      ],
+      [
+        "National Cyber Crime Reporting Portal",
+        "https://cybercrime.gov.in/"
+      ],
+      [
+        "Ministry of Home Affairs on helpline 1930",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290377&lang=2&reg=48"
+      ],
+      [
+        "The Indian Express on the two transfer layers",
+        "https://indianexpress.com/article/cities/mumbai/bank-of-maharashtra-cyberattack-rs-92-crore-pune-police-cbi-11014435/"
+      ],
+      [
+        "The Times of India on the suspected mule accounts",
+        "https://timesofindia.indiatimes.com/city/pune/bom-cyber-heist-hackers-bypass-payment-checks-route-92-5cr-via-1k-transfers-to-a/cs/articleshow/136904228.cms"
+      ]
+    ],
+    "keywords": "Bank of Maharashtra cyberattack mule accounts money mules Pune Police banking fraud OTP 1930 Rahul English MahaPay Part 2 92.54 crore transaction layers",
+    "youtube": "92lbuweNQ48"
+  },
+  {
+    "id": "bank-of-maharashtra-mule-accounts-marathi",
+    "lang": "mr",
+    "other": "bank-of-maharashtra-mule-accounts",
+    "art": "bank-of-maharashtra-mule-accounts",
+    "title": "₹92.54 कोटी गेले तरी कुठे?",
+    "topic": "Banking security",
+    "product": "बँक ऑफ महाराष्ट्र · भाग 2 · मराठी",
+    "seconds": 138,
+    "hook": "सकाळीच राहुलला मेसेज येतो. अकाउंटमध्ये ₹10 लाख जमा! मी विचारलं, “काय रे राहुल, एवढं काय विकलंस?” तो म्हणाला, “अरे सौरभ, मी अजून दुकानाचं शटरसुद्धा उघडलं नाहीये!”",
+    "summary": "राहुलचं दुकान अजून बंद आहे. मग त्याच्या अकाउंटमध्ये ₹10 लाख कुठून आले? राहुलच्या उदाहरणावरून समजून घेऊया, Mule Account म्हणजे काय.",
+    "steps": [
+      [
+        "कालच्या मेसेजमध्ये काय होतं?",
+        "“राहुल, आमचं एक पेमेंट तुझ्या अकाउंटवर येईल. तेवढं पुढे पाठवशील का? तुला कमिशन देतो.” राहुलला वाटलं, एवढंच तर करायचंय! पण ते पैसे एका कंपनीच्या अकाउंटमधून चोरले होते. राहुलच्या या काल्पनिक उदाहरणात चोरलेले पैसे पुढे पाठवायला त्याचं अकाउंट वापरलं. अशा अकाउंटला Mule Account म्हणतात."
+      ],
+      [
+        "₹10 लाखांचे ₹20 लाख कसे झाले?",
+        "कंपनीकडून राहुलकडे ₹10 लाख आले. त्यानं ₹6 लाख एका अकाउंटवर आणि ₹4 लाख दुसऱ्यावर पाठवले. तिन्ही ट्रान्सफर्सची बेरीज ₹20 लाख होते. पण कंपनीच्या अकाउंटमधून गेले फक्त ₹10 लाख. बँक ऑफ महाराष्ट्रच्या प्रकरणात पुणे पोलिसांनी पहिल्या लेयरमध्ये 1,113 आणि दुसऱ्या लेयरमध्ये 7,900 ट्रान्सफर्स झाल्याचं सांगितलं. एकच रक्कम पुढे गेली की पुन्हा एक ट्रान्सफर दिसतो."
+      ],
+      [
+        "पण Send कुणी दाबलं?",
+        "राहुलनं कुणालाही OTP दिला नाही. पैसे त्यानं स्वतःच पाठवले. स्टेटमेंटमध्ये बघा. ₹10 लाख आले, ₹10 लाख गेले. राहुलकडे उरलं किती? एक रुपयाही नाही. तुमच्या अकाउंटमध्ये असे पैसे आले तर पुढे पाठवू नका. बँकेच्या अधिकृत नंबरवर लगेच फोन करा. ऑनलाइन आर्थिक फसवणूक झाली असेल तर लगेच 1930 वर कॉल करा किंवा cybercrime.gov.in वर तक्रार करा."
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "दुकान उघडायच्या आधीच ₹10 लाख जमा"
+      ],
+      [
+        19,
+        "कालचा मेसेज आणि कमिशनची ऑफर"
+      ],
+      [
+        39,
+        "पैसे ट्रेस केले तर कुणाचं नाव येईल?"
+      ],
+      [
+        53,
+        "₹10 लाखांचे ₹6 लाख आणि ₹4 लाख"
+      ],
+      [
+        67,
+        "कंपनीचे किती पैसे गेले?"
+      ],
+      [
+        80,
+        "पुणे पोलिसांनी काय सांगितलं?"
+      ],
+      [
+        104,
+        "OTP दिला नाही, पण Send कुणी दाबलं?"
+      ],
+      [
+        119,
+        "असे पैसे आले तर काय करायचं?"
+      ]
+    ],
+    "question": "राहुलला ₹10 लाख आले. त्यानं ₹6 लाख आणि ₹4 लाख पुढे पाठवले. मग कंपनीच्या अकाउंटमधून किती पैसे गेले?",
+    "answers": [
+      "₹20 लाख",
+      "₹10 लाख"
+    ],
+    "correct": 1,
+    "why": "कंपनीच्या अकाउंटमधून एकदाच ₹10 लाख गेले. राहुलनं त्याच पैशांचे दोन भाग करून ते पुढे पाठवले.",
+    "refs": [
+      [
+        "RBI च्या गाइडमध्ये म्यूल अकाउंट, पान 19",
+        "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf#page=19"
+      ],
+      [
+        "सायबर फसवणुकीची ऑनलाइन तक्रार",
+        "https://cybercrime.gov.in/"
+      ],
+      [
+        "1930 हेल्पलाइनबद्दल गृह मंत्रालयाची माहिती",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290377&lang=2&reg=48"
+      ],
+      [
+        "पुणे पोलिसांनी दिलेले आकडे · The Indian Express",
+        "https://indianexpress.com/article/cities/mumbai/bank-of-maharashtra-cyberattack-rs-92-crore-pune-police-cbi-11014435/"
+      ],
+      [
+        "ही अकाउंट्स कधी उघडली? · The Times of India",
+        "https://timesofindia.indiatimes.com/city/pune/bom-cyber-heist-hackers-bypass-payment-checks-route-92-5cr-via-1k-transfers-to-a/cs/articleshow/136904228.cms"
+      ]
+    ],
+    "keywords": "Bank of Maharashtra Marathi cyberattack mule account money mules Marathi Pune Police cyber fraud pune mahaPay Part 2 राहुल म्यूल अकाउंट सायबर फसवणूक बँक ऑफ महाराष्ट्र मराठी 1930",
+    "youtube": "pXNLev7g0Vo"
+  },
+  {
     "id": "bank-of-maharashtra-mahapay",
     "title": "Who approved ₹92.54 crore in transfers?",
     "topic": "Banking security",

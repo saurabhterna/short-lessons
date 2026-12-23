@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <defs>
+    <linearGradient id="paper" x2=".2" y2="1"><stop stop-color="#fffcef"/><stop offset="1" stop-color="#c6ecdf"/></linearGradient>
+    <linearGradient id="gold" x2=".6" y2="1"><stop stop-color="#ffe596"/><stop offset="1" stop-color="#ff984b"/></linearGradient>
+    <g id="coin">
+      <circle cy="4" r="21" fill="#b9602d"/><circle r="21" fill="url(#gold)"/><circle r="17" stroke="#ffeeae" stroke-width="1.5"/>
+      <path d="M-7-9H7M-7-4H7M-6-9C4-9 4 1-6 1L4 10" stroke="#784525" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="account">
+      <rect x="-57" y="-38" width="122" height="88" rx="19" fill="#092f30"/>
+      <rect x="-61" y="-44" width="122" height="88" rx="19" fill="url(#paper)"/>
+      <circle cy="-14" r="14" fill="#197369"/><path d="M-27 24c1-32 53-32 54 0Z" fill="#197369"/>
+    </g>
+  </defs>
+  <g stroke="#a9dece" opacity=".35">
+    <circle cx="300" cy="180" r="162" stroke-dasharray="4 6"/>
+    <ellipse cx="300" cy="180" rx="260" ry="116" transform="rotate(-12 300 180)"/>
+  </g>
+  <g stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M278 174C396 174 317 89 440 89l-14-12m14 12-14 12" stroke="#ffca70"/>
+    <path d="M278 174C396 174 317 265 440 265l-14-12m14 12-14 12" stroke="#8de5c3"/>
+  </g>
+  <use href="#account" x="460" y="105"/><use href="#account" x="460" y="252"/>
+  <g transform="translate(187 178) rotate(-8)">
+    <rect x="-76" y="-121" width="168" height="258" rx="30" fill="#082d30"/>
+    <rect x="-84" y="-129" width="168" height="258" rx="30" fill="#072a2f" stroke="#a6decd" stroke-width="5"/>
+    <rect x="-72" y="-117" width="144" height="234" rx="21" fill="url(#paper)"/>
+    <rect x="-27" y="-112" width="54" height="10" rx="5" fill="#0b3a3b"/>
+    <path d="M-49-39v-17l10-22h78l10 22v17z" fill="#df7547"/>
+    <path d="M-32-39v-17l6-22h10l-2 22v17zm34 0v-39h12l4 22v17zm33 0v-17l-8-22h9l11 22v17z" fill="#fff4cb"/>
+    <path d="M-42-39v51h84v-51" fill="#25776d"/><path d="M-29 12v-34h58v34" fill="#86caba"/>
+    <rect x="-55" y="32" width="110" height="47" rx="10" fill="#0b655d"/>
+    <text x="0" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="white">+10L</text>
+    <path d="M-19 105h38" stroke="#0b4944" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <use href="#coin" transform="translate(270 175) scale(1.7)"/>
+  <use href="#coin" x="366" y="109"/><use href="#coin" x="366" y="241"/>
+  <g font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#fff4d8" text-anchor="middle"><text x="369" y="68">6L</text><text x="367" y="307">4L</text></g>
+</svg>

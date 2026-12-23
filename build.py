@@ -42,12 +42,13 @@ def page(content, row=None):
     title = esc(row['title']+' | ') if row else ''
     desc = esc(row['summary']) if row else 'Learn cloud and AI security with Dr. Saurabh Patil. Short videos, real-life examples and practical questions.'
     image = site+'lessons/'+(row or items[0])['id']+'/poster.jpg'
+    language = (row or {}).get('lang','en')
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="{language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}Short Lessons by Dr. Saurabh Patil</title>
 <meta name="description" content="{desc}"><meta property="og:image" content="{image}">
 <meta name="theme-color" content="#104844"><link rel="icon" href="{base}assets/mark.svg">
-<link rel="stylesheet" href="{base}assets/site.css?v=2"><script defer src="{base}assets/site.js?v=2"></script></head>
+<link rel="stylesheet" href="{base}assets/site.css?v=3"><script defer src="{base}assets/site.js?v=3"></script></head>
 <body data-lessons="{' '.join(i['id'] for i in items)}"><a class="skip" href="#content">Skip to content</a>
 <header><div class="wrap nav"><a class="brand" href="{base}"><img src="{base}assets/mark.svg" width="42" height="42" alt="">Short Lessons</a>
 <span class="author">by Dr. Saurabh Patil</span>
@@ -62,9 +63,10 @@ def page(content, row=None):
 def card(d):
     uid=d['id']
     art=d.get('art',uid)
+    lang = ' lang="mr"' if d.get('lang') == 'mr' else ''
     return f'''<article class="card" data-id="{uid}" data-topic="{esc(d['topic'])}" data-search="{esc(d['hook']+' '+d['summary']+' '+d.get('keywords',''))}">
 <a href="lessons/{uid}/"><div class="art"><img src="assets/{art}.svg" alt=""><span class="duration">{icon('play')}{clock(d['seconds'])}</span></div>
-<div class="copy"><span class="label">{esc(d['product'])}</span><h3>{esc(d['title'])}</h3><p>{esc(d['summary'])}</p></div></a>{save(d)}</article>'''
+<div class="copy"{lang}><span class="label">{esc(d['product'])}</span><h3>{esc(d['title'])}</h3><p>{esc(d['summary'])}</p></div></a>{save(d)}</article>'''
 
 def library():
     d=items[0]
@@ -89,18 +91,31 @@ def detail(d,following):
     chapters=''.join(f'<a href="{esc(youtube(d,s))}" target="_blank" rel="noopener"><span>{clock(s)}</span>{esc(label)} {icon("outside")}</a>' for s,label in d['chapters'])
     answers=''.join(f'<button type="button" data-choice="{n}">{esc(a)}</button>' for n,a in enumerate(d['answers']))
     watch=esc(youtube(d))
+    mr=d.get('lang')=='mr'
+    other=d.get('other')
+    switch=''
+    if other:
+        assert any(i['id']==other and i.get('other')==d['id'] for i in items)
+        label='English version' if mr else 'मराठीमध्ये पाहा'
+        switch=f'<a class="language" href="../{other}/" hreflang="{"en" if mr else "mr"}">{label}</a>'
+    watch_label = 'YouTube वर पाहा' if mr else 'Watch on YouTube'
+    caption_label = 'मराठी कॅप्शन्स' if mr else 'English captions'
+    chapter_label = 'YouTube वरील भाग' if mr else 'Chapters on YouTube'
+    quiz_label = 'एक प्रश्न' if mr else 'Quick check'
+    more_label = 'अधिक माहिती' if mr else 'Read more'
+    next_label = 'पुढचा धडा' if mr else 'Next lesson'
     return page(f'''
 <div class="subnav"><a href="../../">{icon('back')} All lessons</a><button id="share">{icon('copy')} Copy link</button>{save(d)}</div>
 <article class="detail{wide}">
-<div class="intro"><span class="label">{esc(d['product'])} &nbsp; · &nbsp; {clock(d['seconds'])}</span><h1>{esc(d['title'])}</h1><p>{esc(d['hook'])}</p></div>
+<div class="intro"><span class="label">{esc(d['product'])} &nbsp; · &nbsp; {clock(d['seconds'])}</span>{switch}<h1>{esc(d['title'])}</h1><p>{esc(d['hook'])}</p></div>
 <aside><a class="watch-cover" href="{watch}" target="_blank" rel="noopener" aria-label="Watch {esc(d['title'])} on YouTube">
-<img src="poster.jpg" alt=""><span>{icon('play')} Watch on YouTube {icon('outside')}</span></a>
-<details open><summary>Chapters on YouTube</summary>{chapters}</details>
-<div class="media-links"><a download="{d['id']}.vtt" href="captions.vtt">English captions</a></div></aside>
+<img src="poster.jpg" alt=""><span>{icon('play')} {watch_label} {icon('outside')}</span></a>
+<details open><summary>{chapter_label}</summary>{chapters}</details>
+<div class="media-links"><a download="{d['id']}.vtt" href="captions.vtt">{caption_label}</a></div></aside>
 <div class="notes"><ol>{steps}</ol>
-<section class="quiz" data-answer="{d['correct']}"><span class="label">{icon('book')}Quick check</span><h2>{esc(d['question'])}</h2>{answers}<div aria-live="polite"><p hidden><strong></strong> {esc(d['why'])}</p></div></section>
-<section class="refs"><h2>Read more</h2>{refs}</section>
-<a class="next" href="../{following['id']}/"><div><span class="label">Next lesson</span><h3>{esc(following['title'])}</h3></div>{icon('right')}</a></div></article>''',d)
+<section class="quiz" data-answer="{d['correct']}"><span class="label">{icon('book')}{quiz_label}</span><h2>{esc(d['question'])}</h2>{answers}<div aria-live="polite"><p hidden><strong></strong> {esc(d['why'])}</p></div></section>
+<section class="refs"><h2>{more_label}</h2>{refs}</section>
+<a class="next" href="../{following['id']}/"><div><span class="label">{next_label}</span><h3>{esc(following['title'])}</h3></div>{icon('right')}</a></div></article>''',d)
 
 def markdown(d):
     notes='\n'.join(f'{n}. **{k}** — {v}' for n,(k,v) in enumerate(d['steps'],1))
