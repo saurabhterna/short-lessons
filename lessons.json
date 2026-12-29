@@ -5,6 +5,9 @@
     "other": "bank-of-maharashtra-mule-accounts-marathi",
     "title": "Where did ₹92.54 crore go?",
     "topic": "Banking security",
+    "groups": [
+      "security"
+    ],
     "product": "Bank of Maharashtra · Part 2 · English",
     "seconds": 110,
     "headline": "Where did<br><em>₹92.54 crore</em> go?",
@@ -683,6 +686,9 @@
     "id": "bank-of-maharashtra-mahapay",
     "title": "Who approved ₹92.54 crore in transfers?",
     "topic": "Banking security",
+    "groups": [
+      "security"
+    ],
     "product": "Bank of Maharashtra · MahaPay · Part 1",
     "seconds": 168,
     "youtube": "SewCU7EL4GA",
@@ -772,6 +778,10 @@
     "id": "indirect-prompt-injection",
     "title": "Who approved the ₹5,000 refund?",
     "topic": "AI security",
+    "groups": [
+      "ai",
+      "oci"
+    ],
     "product": "OCI Generative AI Guardrails",
     "seconds": 53,
     "youtube": "-WsIdrPBGMA",
@@ -837,6 +847,10 @@
     "id": "agent-control",
     "title": "Who controls your AI agent?",
     "topic": "AI security",
+    "groups": [
+      "oci",
+      "ai"
+    ],
     "product": "OCI IAM & MCP Gateway",
     "seconds": 131,
     "youtube": "KTp_5mPNLZ0",
@@ -900,6 +914,10 @@
     "id": "security-mesh",
     "title": "My key. Your room?",
     "topic": "AI security",
+    "groups": [
+      "ai",
+      "security"
+    ],
     "product": "Oracle AI Security Mesh",
     "seconds": 140,
     "youtube": "C3dkHco61bw",
@@ -956,6 +974,10 @@
     "id": "protecting-oci",
     "title": "My ticket is confirmed. Why can’t I check in?",
     "topic": "OCI security",
+    "groups": [
+      "oci",
+      "security"
+    ],
     "product": "OCI workload resilience",
     "seconds": 148,
     "youtube": "r931c-Gs2aU",
@@ -1016,6 +1038,10 @@
     "id": "defense-factory",
     "title": "How does OpenAI’s Defense Factory work?",
     "topic": "AI security",
+    "groups": [
+      "ai",
+      "security"
+    ],
     "product": "OpenAI Defense Factory",
     "seconds": 139,
     "hook": "The doctor prescribed a treatment. Why schedule a follow-up visit?",
