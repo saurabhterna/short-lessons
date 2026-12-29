@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245">
+<defs>
+<g id="note" stroke="#2c5a4a" stroke-width="3"><rect x="-35" y="-19" width="70" height="38" rx="4" fill="#9fdcb5"/><circle r="10" fill="#dff5e4"/><path fill="none" stroke-width="2.4" d="M-4-5h8m-8 4h8m-7-4c8 0 7 7 0 7l6 5"/></g>
+</defs>
+<path fill="#7564ad" d="M0 0h480v245H0z"/>
+<g fill="#8473bb"><path d="M240 130 60 0h70zM240 130 205 0h70zM240 130 350 0h70zM240 130 480 70v55zM240 130 480 190v55h-30zM240 130 330 245h-75zM240 130 150 245H60zM240 130 0 185v-50zM240 130 0 90V40z"/></g>
+<path fill="#554588" d="M0 213h480v32H0z"/>
+<g stroke="#33284f" stroke-width="4" stroke-linejoin="round">
+<path fill="#c5583f" d="M83 125 97 47q2-9 11-9h118q9 0 11 9l14 78z"/><path fill="#f0c691" stroke-width="3" d="m99 117 11-63h114l11 63z"/>
+</g>
+<use href="#note" transform="translate(128 128) rotate(-14)"/><use href="#note" transform="translate(204 126) rotate(12)"/><use href="#note" transform="translate(166 118) rotate(-3)"/>
+<g stroke="#33284f" stroke-width="4" stroke-linejoin="round">
+<rect x="76" y="134" width="182" height="80" rx="12" fill="#d9674a"/><path fill="none" d="M76 160h182"/>
+<path fill="none" stroke-width="7" d="M142 134v-4q0-9 9-9h32q9 0 9 9v4"/>
+<rect x="103" y="149" width="21" height="22" rx="4" fill="#ffd166"/><rect x="210" y="149" width="21" height="22" rx="4" fill="#ffd166"/>
+<path fill="#4f8fd0" d="m274 112 77-50 77 50z"/><circle cx="351" cy="93" r="10" fill="#ffd166" stroke-width="3"/>
+<path fill="#fff4dc" d="M281 112h140v15H281z"/>
+<path fill="#e3d6bd" d="M291 127h120v64H291z"/>
+<g fill="#fffaf0"><path d="M289 127h19v64h-19zM321 127h15v64h-15zM366 127h15v64h-15zM394 127h19v64h-19z"/></g>
+<path fill="#4a3a73" d="M340 191v-34q11-14 22 0v34z"/>
+<path fill="#fff4dc" d="M279 191h144v11H279zM270 202h162v12H270z"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle"><circle cx="262" cy="84" r="27" fill="#ffd166" stroke="#33284f" stroke-width="4"/><text x="262" y="98" font-size="39" fill="#33284f">?</text></g>
+</svg>

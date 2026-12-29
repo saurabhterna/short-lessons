@@ -79,10 +79,11 @@ if ($('#q')) {
       const ok = button.dataset.choice === quiz.dataset.answer;
       for (const b of buttons) b.classList.remove('correct','wrong');
       button.classList.add(ok ? 'correct' : 'wrong');
-      const marathi = document.documentElement.lang === 'mr';
-      $('.quiz strong').textContent = marathi
-        ? (ok ? 'बरोबर!' : 'पुन्हा विचार करा.')
-        : (ok ? 'Correct.' : 'Try again.');
+      const [right, wrong] = {
+        mr: ['बरोबर!', 'पुन्हा विचार करा.'],
+        hi: ['सही!', 'फिर से सोचिए।']
+      }[document.documentElement.lang] || ['Correct.', 'Try again.'];
+      $('.quiz strong').textContent = ok ? right : wrong;
       $('.quiz p').hidden = false;
     };
   }

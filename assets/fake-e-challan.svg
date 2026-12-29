@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245">
+<defs>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="2" fill="#fff3cf" opacity=".55"/></pattern>
+<g id="cap" stroke="#3d342c" stroke-width="4" stroke-linejoin="round">
+<path fill="#c9a064" d="M-45-4C-66-30-44-50 0-52 44-50 66-30 45-4Z"/>
+<path fill="#294b94" d="M-45-8Q0-20 45-8V8Q0-4-45 8Z"/>
+<path fill="#1d2740" d="M-45 8Q0-4 45 8 40 24 0 24-40 24-45 8Z"/>
+<circle cy="-28" r="9" fill="#ffd166" stroke-width="3"/>
+</g>
+<g id="phone" stroke="#3d342c" stroke-width="4">
+<rect x="-46" y="-66" width="92" height="140" rx="15" fill="#25324e"/>
+<rect x="-37" y="-56" width="74" height="120" rx="8" fill="#fffaf0" stroke-width="2"/>
+<path stroke="#2f6bd0" stroke-width="13" d="M-36-49h72"/>
+<path stroke="#d9483b" stroke-width="9" stroke-linecap="round" d="M-24-25h48"/>
+<path stroke="#a9b0ba" stroke-width="6" stroke-linecap="round" d="M-24-9h48m-48 13h31"/>
+</g>
+</defs>
+<path fill="#f3c873" d="M0 0h480v245H0z"/><path fill="url(#d)" d="M0 0h480v245H0z"/>
+<path fill="#5d6673" d="M0 212h480v33H0z"/><path stroke="#fff0c9" stroke-width="5" stroke-dasharray="30 22" d="M8 229h480"/>
+<path fill="none" stroke="#e0a94b" stroke-width="5" d="M0 209h480"/>
+<use href="#phone" x="164" y="133"/><use href="#phone" x="316" y="133"/>
+<use href="#cap" x="164" y="66"/><use href="#cap" x="316" y="66"/>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<g stroke="#3d342c" stroke-width="4" fill="#fffaf0"><circle cx="164" cy="177" r="21"/><circle cx="316" cy="177" r="21"/></g>
+<g font-size="27" fill="#25324e"><text x="164" y="187">1</text><text x="316" y="187">2</text></g>
+<circle cx="240" cy="126" r="31" fill="#d9483b" stroke="#3d342c" stroke-width="4"/><text x="240" y="142" font-size="45" fill="#fffaf0">?</text>
+</g>
+</svg>
