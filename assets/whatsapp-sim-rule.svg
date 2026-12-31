@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245">
+<defs><pattern id="b" width="44" height="40" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="3" d="M8 12q0-6 6-6h12q6 0 6 6v6q0 6-6 6H18l-7 6v-7q-3-1-3-5z"/></pattern></defs>
+<path fill="#8fcfa6" d="M0 0h480v245H0z"/><path fill="url(#b)" d="M0 0h480v245H0z"/>
+<path fill="#4f9a70" d="M0 214h480v31H0z"/>
+<g transform="rotate(-7 170 122)" stroke="#22344f" stroke-width="4" stroke-linejoin="round">
+<rect x="108" y="20" width="124" height="204" rx="21" fill="#22344f"/><rect x="119" y="32" width="102" height="180" rx="12" fill="#fffaf0" stroke-width="2"/>
+<path stroke-width="7" stroke-linecap="round" d="M157 41h26"/>
+<path fill="#239067" d="M133 76q0-14 14-14h46q14 0 14 14v29q0 14-14 14h-27l-21 17v-17q-12-1-12-14z"/>
+<path fill="none" stroke="#fffaf0" stroke-width="8" stroke-linecap="round" d="m155 90 11 11 20-22"/>
+<g fill="#e5e9ef" stroke="none"><rect x="131" y="150" width="78" height="17" rx="8"/><rect x="131" y="175" width="54" height="17" rx="8"/></g>
+</g>
+<g transform="rotate(9 306 142)" stroke="#22344f" stroke-width="4" stroke-linejoin="round">
+<path fill="#fffaf0" d="M262 84q0-10 10-10h50l28 28v96q0 10-10 10h-68q-10 0-10-10z"/>
+<rect x="280" y="128" width="52" height="58" rx="9" fill="#ffcf6b"/><path fill="none" stroke-width="3" d="M280 147h16v20h-16m52-20h-16v20h16m-36-39v19m20-19v19m-20 39v-19m20 19v-19"/>
+</g>
+<path fill="none" stroke="#22344f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M268 60q-10-22-34-16m10-12-12 12 14 10"/>
+<g stroke="#22344f" stroke-width="4" stroke-linejoin="round">
+<rect x="366" y="98" width="88" height="96" rx="12" fill="#fffaf0"/><path fill="#d9483b" d="M366 126v-16q0-12 12-12h64q12 0 12 12v16z"/>
+<path stroke-width="8" stroke-linecap="round" d="M389 90v15m42-15v15"/>
+</g>
+<text x="410" y="181" font-family="Arial,sans-serif" font-size="54" font-weight="bold" text-anchor="middle" fill="#22344f">1</text>
+</svg>

@@ -94,6 +94,312 @@
     "youtube": "92lbuweNQ48"
   },
   {
+    "id": "ddos-attack-marathi",
+    "lang": "mr",
+    "art": "ddos-attack",
+    "title": "ICICI बँकेची सेवा ठप्प! DDoS म्हणजे काय?",
+    "topic": "Banking security",
+    "product": "DDoS · मराठी",
+    "seconds": 86,
+    "hook": "31 डिसेंबर 2026 ला सगळीकडे हीच बातमी. काहींच्या स्क्रीनवर आलं, “DDoS Attack!” व्हिडिओ आला, तेव्हा बँकेनं कारण सांगितलं नव्हतं. नंतर संध्याकाळी बँकेनं सांगितलं, की ही अंतर्गत तांत्रिक अडचण होती, सायबर घुसखोरी (cyber breach) नाही. पण DDoS म्हणजे काय? तुमच्या फोनवरूनच समजेल.",
+    "summary": "हजार नंबरवरून एकाच वेळी ब्लँक कॉल आले, तर घरच्यांचा फोन लागेल का? तुमच्याच फोनच्या उदाहरणातून समजून घ्या DDoS Attack म्हणजे काय, आणि हॅकर एवढे कॉम्प्युटर आणतो कुठून.",
+    "steps": [
+      [
+        "फोन चालू, पण unavailable",
+        "समजा, हजार नंबरवरून एकाच वेळी ब्लँक कॉल येतायत. कुणाकुणाला ब्लॉक कराल? तेवढ्यात तुमची मुलगी फोन करते, पण सारखा एंगेज! तुमचा फोन चालू आहे. पण मुलीसाठी तो unavailable आहे. म्हणजे, असून नसल्यासारखा! (हे उदाहरण काल्पनिक आहे.)"
+      ],
+      [
+        "DDoS म्हणजे खोटी गर्दी",
+        "आता फोनच्या जागी बँकेचं ॲप ठेवा. हजारो कॉम्प्युटर एकाच वेळी ते उघडायला लागतात. मग खऱ्या ग्राहकांसाठी ॲप असून नसल्यासारखं होतं. यालाच DDoS (Distributed Denial of Service) म्हणतात. हा हल्ला पैशांवर नाही, सेवेवर असतो. खोटी गर्दी करून सेवा बंद पाडायची, म्हणजेच availability बंद करायची!"
+      ],
+      [
+        "एवढे कॉम्प्युटर येतात कुठून?",
+        "तुमच्या-आमच्याकडूनच! हॅकर कॉम्प्युटर आणि CCTV कॅमेरे गुपचूप ताब्यात घेतो. मालकांना पत्ताही नसतो. म्हणून घरच्या CCTV चा कंपनीनं दिलेला पासवर्ड आजच बदला. जमत नसेल, तर कॅमेरा बसवणाऱ्याला सांगा. आणि अडीअडचणीला थोडी रोख किंवा दुसऱ्या बँकेचं ॲप तयार ठेवा."
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "ICICI बँकेची सेवा ठप्प!"
+      ],
+      [
+        14,
+        "तुमच्या फोनचं उदाहरण"
+      ],
+      [
+        35,
+        "DDoS म्हणजे काय?"
+      ],
+      [
+        56,
+        "हॅकर एवढे कॉम्प्युटर आणतो कुठून?"
+      ],
+      [
+        67,
+        "तुम्ही काय कराल?"
+      ]
+    ],
+    "question": "गॅस बुकिंगच्या नंबरवर कुणीतरी हजारो खोटे कॉल करतंय. तुमचा कॉल लागतच नाही. हा हल्ला कशावर झाला?",
+    "answers": [
+      "सेवेवर, म्हणजेच availability वर",
+      "तुमच्या पैशांवर"
+    ],
+    "correct": 0,
+    "why": "नंबर चालू आहे, पण खोट्या गर्दीमुळे तुमच्यासाठी तो unavailable आहे. DDoS मध्ये ॲपचं आणि वेबसाइटचं असंच होतं.",
+    "refs": [
+      [
+        "DDoS म्हणजे काय? · CISA, अमेरिका",
+        "https://www.cisa.gov/tips/ST04-015"
+      ],
+      [
+        "ICICI बँकेनं काय सांगितलं, 31 डिसेंबर · Deccan Chronicle",
+        "https://www.deccanchronicle.com/business/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach-2018937"
+      ],
+      [
+        "“DDOS Attack Detected” मेसेज · Free Press Journal",
+        "https://www.freepressjournal.in/tech/icici-bank-imobile-app-down-users-report-login-balance-check-transfer-issues"
+      ],
+      [
+        "हॅक झालेले CCTV आणि 2016 चा हल्ला · Krebs on Security",
+        "https://krebsonsecurity.com/2016/10/hacked-cameras-dvrs-powered-todays-massive-internet-outage/"
+      ]
+    ],
+    "keywords": "DDoS attack meaning ICICI Bank iMobile app down outage server down net banking 31 December 2026 denial of service availability botnet hacked CCTV camera default password डीडॉस हल्ला ICICI बँक ॲप बंद सेवा ठप्प खोटी गर्दी एंगेज ब्लँक कॉल मराठी Marathi",
+    "youtube": "H3xaswrMGpI"
+  },
+  {
+    "id": "new-year-card-apk-hindi",
+    "lang": "hi",
+    "other": "new-year-card-apk-marathi",
+    "art": "new-year-card-apk",
+    "title": "Happy New Year का कार्ड खोला, फ़ोन बोला “Install”!",
+    "topic": "Online scams",
+    "product": "नए साल का कार्ड · हिंदी",
+    "seconds": 72,
+    "hook": "Happy New Year का कार्ड खोला, और फ़ोन बोला, “Install कीजिए!” राहुल की माँ बोलीं, “मेरी बहन के नंबर से आया है। दबा दूँ?” मैंने कहा, “आंटी, रुकिए!”",
+    "summary": "बहन के नंबर से शुभकामना कार्ड आया, पर वो कार्ड नहीं, ऐप है। Install दबाना मतलब घर की चाबी देना। ऐसा कार्ड आए, तो क्या करना है, 3 आसान बातों में सीखिए।",
+    "steps": [
+      [
+        "Install दबाना मतलब चाबी देना",
+        "कोई कार्ड देने दरवाज़े पर आए, तो क्या आप उसे घर की चाबी देते हैं? ये भी कार्ड नहीं, ऐप है। फ़ाइल के नाम के आख़िर में देखिए, .apk। ये आपके OTP पढ़ सकता है और बैंक से पैसे भी निकाल सकता है। इस साल हर तरह के APK की 26,268 शिकायतें आईं और करीब ₹133 करोड़ गए (गृह मंत्रालय, 10 दिसंबर 2026)।"
+      ],
+      [
+        "कार्ड आए, तो क्या करें?",
+        "कार्ड देखने के लिए Install की ज़रूरत नहीं। पूछे, तो डिलीट कीजिए। फिर भेजने वाले को फ़ोन करके पूछिए। आंटी ने बहन को फ़ोन किया, तो वो बोली, “अरे, मैंने तो कुछ भेजा ही नहीं!” उसका फ़ोन पहले ही हैक हो चुका था। (राहुल की माँ और उनकी बहन काल्पनिक हैं।)"
+      ],
+      [
+        "गलती से Install हो जाए, तो?",
+        "Wi-Fi और मोबाइल डेटा तुरंत बंद कीजिए। दूसरे फ़ोन से बैंक को बताइए और 1930 पर कॉल कीजिए। वो मैसेज सँभालकर रखिए, शिकायत में काम आएगा।"
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "कार्ड खोला, फ़ोन बोला “Install”"
+      ],
+      [
+        10,
+        "घर की चाबी देते हैं क्या?"
+      ],
+      [
+        28,
+        "26,000 से ज़्यादा शिकायतें"
+      ],
+      [
+        35,
+        "क्या करना है? 3 उपाय"
+      ],
+      [
+        56,
+        "बहन को फ़ोन किया, तो…"
+      ]
+    ],
+    "question": "बहन के नंबर से कार्ड आया। खोलते ही फ़ोन कहता है, “Install कीजिए।” क्या करेंगे?",
+    "answers": [
+      "Install कर दूँगा/दूँगी, नंबर तो बहन का ही है",
+      "डिलीट करके बहन को फ़ोन करूँगा/करूँगी"
+    ],
+    "correct": 1,
+    "why": "कार्ड देखने के लिए Install की ज़रूरत नहीं। और बहन का फ़ोन हैक हुआ हो, तो उसके नंबर से चोर भी मैसेज भेज सकता है।",
+    "refs": [
+      [
+        "APK ठगी के आँकड़े, 10 दिसंबर 2026 · गृह मंत्रालय",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847&lang=1&reg=48"
+      ],
+      [
+        "नकली ऐप के बाद क्या करें? · महाराष्ट्र साइबर",
+        "https://mhcyber.gov.in/documents/20117/5219194/CERTMH_CTI_2026_24_Financial-Maharashtra_Cyber_GhostBat_RAT_Advisory_19Oct2026.pdf/7effe9f6-7ebc-901c-2198-cfb125697c11"
+      ],
+      [
+        "नए साल के मैसेज पर चेतावनी · Free Press Journal",
+        "https://www.freepressjournal.in/mumbai/beware-of-cyber-traps-hidden-in-new-year-greetings-maharashtra-cyber-issues-advisory-against-fake-gift-links"
+      ],
+      [
+        "पिछले साल की APK चेतावनी · Free Press Journal",
+        "https://www.freepressjournal.in/mumbai/new-year-2026-wishes-mumbaikars-think-before-you-open-apk-file-greetings-on-whatsapp-grp-warns-of-new-scam"
+      ],
+      [
+        "साइबर ठगी की ऑनलाइन शिकायत",
+        "https://cybercrime.gov.in/"
+      ]
+    ],
+    "keywords": "Happy New Year 2027 card APK scam greeting link WhatsApp install app OTP bank money hacked phone malware नए साल का कार्ड शुभकामना कार्ड एपीके इंस्टॉल ठगी आंटी राहुल बहन चाबी हिंदी Hindi 1930",
+    "youtube": "pN2oTT4HS1w"
+  },
+  {
+    "id": "new-year-card-apk-marathi",
+    "lang": "mr",
+    "other": "new-year-card-apk-hindi",
+    "art": "new-year-card-apk",
+    "title": "Happy New Year चं कार्ड उघडलं, फोन म्हणाला “Install”!",
+    "topic": "Online scams",
+    "product": "नवीन वर्षाचं कार्ड · मराठी",
+    "seconds": 72,
+    "hook": "Happy New Year चं कार्ड उघडलं, आणि फोन म्हणाला, “Install करा!” राहुलची आई म्हणाली, “माझ्या बहिणीच्या नंबरवरून आलंय. दाबू का?” मी म्हटलं, “काकू, थांबा!”",
+    "summary": "बहिणीच्या नंबरवरून शुभेच्छांचं कार्ड आलं. पण ते कार्ड नाही, ॲप आहे. Install दाबणं म्हणजे घराची चावी देणं. असं कार्ड आलं, तर काय करायचं, ते 3 सोप्या गोष्टींमधून शिका.",
+    "steps": [
+      [
+        "Install दाबणं म्हणजे चावी देणं",
+        "कुणी कार्ड द्यायला दारात आलं, तर त्याला घराची चावी देता का? हेही कार्ड नाही, ॲप आहे. फाइलच्या नावाच्या शेवटी बघा, .apk. ते तुमचे OTP वाचू शकतं आणि बँकेतले पैसेही काढू शकतं. या वर्षी सर्व प्रकारच्या APK च्या 26,268 तक्रारी आल्या आणि सुमारे ₹133 कोटी गेले (गृह मंत्रालय, 10 डिसेंबर 2026)."
+      ],
+      [
+        "कार्ड आलं, तर काय कराल?",
+        "कार्ड बघायला Install लागत नाही. विचारलं, तर डिलीट करा. मग पाठवणाऱ्याला फोन करून विचारा. काकूंनी बहिणीला फोन केला, तर ती म्हणाली, “अगं, मी तर काहीच पाठवलं नाही!” तिचा फोन आधीच हॅक झाला होता. (राहुलची आई आणि तिची बहीण काल्पनिक आहेत.)"
+      ],
+      [
+        "चुकून Install झालं, तर?",
+        "Wi-Fi आणि मोबाईल डेटा लगेच बंद करा. दुसऱ्या फोनवरून बँकेला कळवा आणि 1930 वर कॉल करा. तो मेसेज जपून ठेवा, तक्रारीला लागेल."
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "कार्ड उघडलं, फोन म्हणाला “Install”"
+      ],
+      [
+        10,
+        "घराची चावी देता का?"
+      ],
+      [
+        28,
+        "26,000 हून जास्त तक्रारी"
+      ],
+      [
+        36,
+        "काय करायचं? 3 उपाय"
+      ],
+      [
+        56,
+        "बहिणीला फोन केला, तर…"
+      ]
+    ],
+    "question": "बहिणीच्या नंबरवरून कार्ड आलं. उघडताच फोन म्हणतो, “Install करा.” काय कराल?",
+    "answers": [
+      "Install करेन, नंबर तर बहिणीचाच आहे",
+      "डिलीट करेन आणि बहिणीला फोन करून विचारेन"
+    ],
+    "correct": 1,
+    "why": "कार्ड बघायला Install लागत नाही. आणि बहिणीचा फोन हॅक झाला असेल, तर तिच्या नंबरवरून चोरही मेसेज पाठवू शकतो.",
+    "refs": [
+      [
+        "APK फसवणुकीचे आकडे, 10 डिसेंबर 2026 · गृह मंत्रालय",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847&lang=1&reg=48"
+      ],
+      [
+        "खोट्या ॲपनंतर काय करायचं? · महाराष्ट्र सायबर",
+        "https://mhcyber.gov.in/documents/20117/5219194/CERTMH_CTI_2026_24_Financial-Maharashtra_Cyber_GhostBat_RAT_Advisory_19Oct2026.pdf/7effe9f6-7ebc-901c-2198-cfb125697c11"
+      ],
+      [
+        "नवीन वर्षाच्या मेसेजबद्दल इशारा · Free Press Journal",
+        "https://www.freepressjournal.in/mumbai/beware-of-cyber-traps-hidden-in-new-year-greetings-maharashtra-cyber-issues-advisory-against-fake-gift-links"
+      ],
+      [
+        "मागच्या वर्षीचा APK इशारा · Free Press Journal",
+        "https://www.freepressjournal.in/mumbai/new-year-2026-wishes-mumbaikars-think-before-you-open-apk-file-greetings-on-whatsapp-grp-warns-of-new-scam"
+      ],
+      [
+        "सायबर फसवणुकीची ऑनलाइन तक्रार",
+        "https://cybercrime.gov.in/"
+      ]
+    ],
+    "keywords": "Happy New Year 2027 card APK scam greeting link WhatsApp install app OTP bank money hacked phone malware नवीन वर्ष शुभेच्छा कार्ड एपीके इन्स्टॉल फसवणूक काकू राहुल बहीण चावी मराठी Marathi 1930",
+    "youtube": "fjJHygExeUA"
+  },
+  {
+    "id": "whatsapp-sim-rule-marathi",
+    "lang": "mr",
+    "art": "whatsapp-sim-rule",
+    "title": "1 जानेवारीला WhatsApp बंद होणार?",
+    "topic": "Phone and WhatsApp",
+    "product": "WhatsApp · मराठी",
+    "seconds": 73,
+    "hook": "काकू डायरीत सगळ्यांचे फोन नंबर लिहायला बसल्या! म्हणाल्या, “1 जानेवारीला WhatsApp बंद होणार!” मी म्हटलं, “काकू, थांबा!”",
+    "summary": "WhatsApp असं अचानक बंद होणार नाही. सिमचा नवा नियम काय आहे, आज कुठलं एक काम करायचं, आणि “सिम व्हेरिफाय करा” या खोट्या मेसेजपासून कसं वाचायचं, ते काकूंच्या गोष्टीतून शिका.",
+    "steps": [
+      [
+        "सरकारचा नियम एवढाच आहे",
+        "ज्या नंबरवर WhatsApp आहे, त्याचं सिम त्याच फोनमध्ये हवं. नवीन WhatsApp सुरू करणाऱ्यांना हा नियम 1 जानेवारी 2027 पासून लागू. आपलं जुनं WhatsApp हळूहळू तपासलं जाईल. सिम नसेल, तर पुढे अडचण येऊ शकते."
+      ],
+      [
+        "आज एकच काम करा",
+        "तुमचं सिम कुठल्या फोनमध्ये आहे, ते बघा. काकूंचं सिम निघालं जुन्या बटणाच्या फोनमध्ये! राहुलनं ते लगेच नव्या फोनमध्ये घातलं. (काकूंची गोष्ट काल्पनिक आहे.)"
+      ],
+      [
+        "“सिम व्हेरिफाय करा” मेसेज आला, तर?",
+        "ती लिंक दाबू नका. लिंक दाबून सहा अंकी कोड दिला, तर तुमचं WhatsApp चोराच्या हातात जाऊ शकतं. खरी सूचना WhatsApp उघडल्यावर स्क्रीनवर दिसते, आणि ती कोड मागत नाही. कोड दिलाच असेल, तर तुमचा नंबर टाकून WhatsApp लगेच पुन्हा सुरू करा. पैसे गेले, तर 1930 वर कॉल करा."
+      ]
+    ],
+    "chapters": [
+      [
+        0,
+        "WhatsApp बंद होणार?"
+      ],
+      [
+        10,
+        "नियम नक्की काय आहे?"
+      ],
+      [
+        26,
+        "आज करायचं एकच काम"
+      ],
+      [
+        37,
+        "“सिम व्हेरिफाय करा” मेसेज"
+      ],
+      [
+        57,
+        "कोड दिलाच असेल, तर?"
+      ]
+    ],
+    "question": "मेसेज आला: “सिम व्हेरिफाय करा, नाहीतर WhatsApp बंद!” सोबत एक लिंक आहे. काय कराल?",
+    "answers": [
+      "लिंक उघडून सहा अंकी कोड टाकेन",
+      "लिंक न दाबता WhatsApp स्वतः उघडून बघेन"
+    ],
+    "correct": 1,
+    "why": "खरी सूचना WhatsApp च्या आतच दिसते, आणि ती कोड मागत नाही. कोड दिला, तर WhatsApp चोराच्या हातात जाऊ शकतं.",
+    "refs": [
+      [
+        "सिमच्या नियमाची सूचना, 12 डिसेंबर 2026 · दूरसंचार विभाग",
+        "https://www.dot.gov.in/static/uploads/2026/12/e65fb79e433a534949325d3e903fa38a.pdf"
+      ],
+      [
+        "खरी सूचना कशी दिसते? · News18 मराठी",
+        "https://news18marathi.com/technology/whatsapp-sim-check-required-alert-popup-sim-binding-rule-india-1-january-2027-check-details-in-marathi-1865576.html"
+      ],
+      [
+        "WhatsApp चोराच्या हातात गेलं, तर? · WhatsApp Help Center",
+        "https://faq.whatsapp.com/1131652977717250/?lang=en"
+      ],
+      [
+        "सायबर फसवणुकीची ऑनलाइन तक्रार",
+        "https://cybercrime.gov.in/"
+      ]
+    ],
+    "keywords": "WhatsApp SIM binding rule 1 January 2027 SIM check required verify SIM scam link 6 digit code account hacked DoT WhatsApp बंद सिम नियम सिम व्हेरिफाय कोड काकू डायरी राहुल मराठी Marathi 1930",
+    "youtube": "x3rpIsDtHZ4"
+  },
+  {
     "id": "fake-e-challan-marathi",
     "lang": "mr",
     "art": "fake-e-challan",

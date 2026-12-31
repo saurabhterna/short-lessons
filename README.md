@@ -8,6 +8,9 @@ AI, OCI and security in English. Online safety in Marathi and Hindi. Every lesso
 
 | Lesson | Question | YouTube | Read |
 |---|---|---|---|
+| [DDoS · मराठी](https://saurabhterna.github.io/short-lessons/lessons/ddos-attack-marathi/) | ICICI बँकेची सेवा ठप्प! DDoS म्हणजे काय? | [1:26](https://www.youtube.com/watch?v=H3xaswrMGpI) | [Notes](lessons/ddos-attack-marathi/README.md) |
+| [नवीन वर्षाचं कार्ड · मराठी](https://saurabhterna.github.io/short-lessons/lessons/new-year-card-apk-marathi/) | Happy New Year चं कार्ड उघडलं, फोन म्हणाला “Install”! | [1:12](https://www.youtube.com/watch?v=fjJHygExeUA) | [Notes](lessons/new-year-card-apk-marathi/README.md) |
+| [WhatsApp · मराठी](https://saurabhterna.github.io/short-lessons/lessons/whatsapp-sim-rule-marathi/) | 1 जानेवारीला WhatsApp बंद होणार? | [1:13](https://www.youtube.com/watch?v=x3rpIsDtHZ4) | [Notes](lessons/whatsapp-sim-rule-marathi/README.md) |
 | [खोटं ई-चलान · मराठी](https://saurabhterna.github.io/short-lessons/lessons/fake-e-challan-marathi/) | गाडीवर दंड? मेसेज नाही, गाडी तपासा! | [1:15](https://www.youtube.com/watch?v=zDzcy0RFBmo) | [Notes](lessons/fake-e-challan-marathi/README.md) |
 | [बँक हॅक · मराठी](https://saurabhterna.github.io/short-lessons/lessons/bank-hacked-my-money-marathi/) | बँक हॅक झाली, तर माझ्या पैशांचं काय? | [1:14](https://www.youtube.com/watch?v=cK9WODwlPIY) | [Notes](lessons/bank-hacked-my-money-marathi/README.md) |
 | [UPI · मराठी](https://saurabhterna.github.io/short-lessons/lessons/upi-money-by-mistake-marathi/) | अनोळखी नंबरवरून ₹2,000 आले! परत पाठवू का? | [1:14](https://www.youtube.com/watch?v=rPuVGjKQQfE) | [Notes](lessons/upi-money-by-mistake-marathi/README.md) |
@@ -19,6 +22,7 @@ AI, OCI and security in English. Online safety in Marathi and Hindi. Every lesso
 
 | Lesson | Question | YouTube | Read |
 |---|---|---|---|
+| [नए साल का कार्ड · हिंदी](https://saurabhterna.github.io/short-lessons/lessons/new-year-card-apk-hindi/) | Happy New Year का कार्ड खोला, फ़ोन बोला “Install”! | [1:12](https://www.youtube.com/watch?v=pN2oTT4HS1w) | [Notes](lessons/new-year-card-apk-hindi/README.md) |
 | [बैंक हैक · हिंदी](https://saurabhterna.github.io/short-lessons/lessons/bank-hacked-my-money-hindi/) | बैंक हैक हुआ, तो मेरे पैसों का क्या? | [1:16](https://www.youtube.com/watch?v=HMHoKdN5zvI) | [Notes](lessons/bank-hacked-my-money-hindi/README.md) |
 
 ## [AI](https://saurabhterna.github.io/short-lessons/ai/)

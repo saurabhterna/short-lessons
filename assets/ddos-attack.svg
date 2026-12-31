@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245">
+<defs>
+<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="3" d="M15 7v16M7 15h16"/></pattern>
+<path id="h" d="M-11-6c0 9 8 17 17 17 3 0 5-2 5-5v-3l-7-3-3 3c-4-2-6-4-8-8l3-3-3-7h-3c-3 0-5 2-5 5z" stroke="none"/>
+<g id="r"><circle r="19" fill="#d9483b" stroke="#22344f" stroke-width="4"/><use href="#h" transform="scale(.86)" x="1" y="1" fill="#fffaf0"/></g>
+</defs>
+<path fill="#7f8fd0" d="M0 0h480v245H0z"/><path fill="url(#p)" d="M0 0h480v245H0z"/>
+<path fill="#4a5899" d="M0 214h480v31H0z"/>
+<g fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11"><path d="M64 48q60 14 116 42M40 118h134M96 176q44-14 80-28M118 30q42 14 68 42M306 82q36-34 74-46M306 126h128"/></g>
+<g stroke="#22344f" stroke-width="4">
+<rect x="180" y="18" width="120" height="206" rx="21" fill="#22344f"/><rect x="191" y="30" width="98" height="182" rx="12" fill="#fffaf0" stroke-width="2"/>
+<path stroke="#22344f" stroke-width="7" stroke-linecap="round" d="M227 39h26"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<rect x="191" y="54" width="98" height="34" fill="#d9483b"/><text x="240" y="79" font-size="24" fill="#fffaf0">DDoS</text>
+<circle cx="240" cy="131" r="29" fill="#ffcf6b" stroke="#22344f" stroke-width="4"/><use href="#h" transform="translate(240 131) scale(1.25)" fill="#22344f"/>
+<text x="240" y="193" font-size="25" fill="#d9483b">1,000</text>
+</g>
+<use href="#r" x="50" y="44"/><use href="#r" x="106" y="26"/><use href="#r" x="98" y="82"/><use href="#r" x="34" y="116"/><use href="#r" x="142" y="122"/><use href="#r" x="88" y="150"/><use href="#r" x="148" y="60"/><use href="#r" x="342" y="54"/><use href="#r" x="394" y="36"/><use href="#r" x="334" y="108"/>
+<g stroke="#22344f" stroke-width="4" stroke-linejoin="round">
+<circle cx="404" cy="146" r="37" fill="#239067"/><use href="#h" transform="translate(404 146) scale(1.55)" fill="#fffaf0"/>
+<circle cx="434" cy="177" r="19" fill="#fffaf0"/><path stroke="#d9483b" stroke-width="7" stroke-linecap="round" d="m427 170 14 14m0-14-14 14"/>
+</g>
+</svg>
